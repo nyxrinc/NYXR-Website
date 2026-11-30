@@ -12,7 +12,19 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-1-2">
+      <article className="update-entry latest-source-entry" id="nyxr-5-1-3">
+        <header><span className="release-channel">NYXR 5.1 / 5.1.3 · WINDOWS</span><time dateTime="2026-11-30">30 NOVEMBER 2026</time></header>
+        <h2>Plays the right video, fixes its own typos, and knows which AI it is.</h2>
+        <p>“Play a video on arithmetic progressions” now plays the top relevant result, typos and all, and “I meant…”
+          redoes your last command with the fix. Ask for your photos and they appear as a gallery in under a second;
+          “close this” closes what NYXR just opened. Ask which AI or model it’s using and it answers from its live
+          settings.</p>
+        <p>Every model is listed (Claude Opus 5.5 included, marked premium), while Auto and fallbacks stay on base models
+          and only on your subscription apps or free providers. Project previews run the real project, React and Vite
+          builds included, and each coding reply shows its steps, model, tokens and time. If you have 5.1.x, this
+          arrives as a small update; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.1</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-1-2">
         <header><span className="release-channel">NYXR 5.1 / 5.1.2 · WINDOWS</span><time dateTime="2026-11-25">25 NOVEMBER 2026</time></header>
         <h2>Switch AI mid-project, and see whose AI it is.</h2>
         <p>Every chat, Game Studio project and Code project has a model pill: pick another provider or model and your

@@ -12,7 +12,18 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-1-3">
+      <article className="update-entry latest-source-entry" id="nyxr-5-1-4">
+        <header><span className="release-channel">NYXR 5.1 / 5.1.4 · WINDOWS</span><time dateTime="2026-11-30">30 NOVEMBER 2026</time></header>
+        <h2>Projects that work like a coding app, every model, and Google sign-in.</h2>
+        <p>Projects is rebuilt: your conversation is the main column, the prompt box and model sit at the bottom, and a
+          side pane switches between Preview, Files, Changes and Run. There’s a Back button on every screen (Esc and your
+          mouse’s back button work too), each reply lists the files it changed with a diff, and Undo rolls a reply’s
+          edits back.</p>
+        <p>Model pickers now show everything each provider offers, Claude Opus 5.5, Opus 5 and Fable included; Auto and
+          fallbacks still stay on base models. Continue with Google now works in Settings → Account, and signing in stays
+          optional. If you have 5.1.x, this arrives as a small update; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.1</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-1-3">
         <header><span className="release-channel">NYXR 5.1 / 5.1.3 · WINDOWS</span><time dateTime="2026-11-30">30 NOVEMBER 2026</time></header>
         <h2>Plays the right video, fixes its own typos, and knows which AI it is.</h2>
         <p>“Play a video on arithmetic progressions” now plays the top relevant result, typos and all, and “I meant…”

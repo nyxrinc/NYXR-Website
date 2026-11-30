@@ -1,8 +1,8 @@
 // Product facts from the current desktop source. Not a release-manifest override.
 export const sourceUpdate = {
   date: '30 November 2026',
-  label: 'NYXR 5.1.3',
-  href: '/updates/#nyxr-5-1-3',
+  label: 'NYXR 5.1.4',
+  href: '/updates/#nyxr-5-1-4',
 };
 export const openJarvisCloudProviders = [
   'OpenRouter',

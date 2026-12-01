@@ -40,7 +40,7 @@ export default function Student({ slidesOnly = false }) {
               ],
               [
                 'Pick a look',
-                'New in 5.1: Studio’s Slides tab offers five styles, adds pictures and lets you restyle a finished deck in one click.',
+                'Studio’s Slides tab offers five styles, adds pictures and lets you restyle a finished deck in one click.',
               ],
               [
                 'Review before presenting',
@@ -54,7 +54,7 @@ export default function Student({ slidesOnly = false }) {
           : [
               [
                 'Homework from the real page',
-                'New in 5.1: say “Ganita Manjari, page 185, Q1 and Q2” and NYXR finds the official textbook PDF, opens the chapter that holds that page and solves the questions step by step, with the maths typeset properly.',
+                'Say “Ganita Manjari, page 185, Q1 and Q2” and NYXR finds the official textbook PDF, opens the chapter that holds that page and solves the questions step by step, with the maths typeset properly.',
               ],
               [
                 'Five places for your week',

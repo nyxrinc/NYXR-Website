@@ -26,7 +26,7 @@ import Download from './pages/Download';
 import { CompanionFeatures, CompanionGuide } from './components/PhoneCompanion';
 import { ExhibitionGuide } from './components/ExhibitionRelease';
 import Student from './pages/Student';
-import Phone, { PhoneShowcase } from './pages/Phone';
+import Phone from './pages/Phone';
 import Updates from './pages/Updates';
 import Pricing from './pages/Pricing';
 import LegalPage, { contactEmail, contactHref } from './pages/Legal';
@@ -34,6 +34,7 @@ import OpenJarvis from './pages/OpenJarvis';
 import Games from './pages/Games';
 import Blog from './pages/Blog';
 import Nyxr5, { Nyxr5Intro } from './pages/Nyxr5';
+import DeskBuddy, { DeskBuddyHome } from './pages/DeskBuddy';
 import SourceUpdates, { HomeEvolution } from './components/SourceUpdates';
 import LatestSetupGuide from './components/LatestSetupGuide';
 import {
@@ -65,7 +66,7 @@ const resourceCopy = {
         <p>Ask in any chat (“make a clicker simulator”), or open Studio → Games and pick a folder: the chat sits on the left, your game plays on the right, and every message makes or changes it. Every version is saved in the folder as a page that plays in any browser. <a href="/games/">Game Studio guide</a>.</p>
         <h3>Talk to it</h3>
         <p>
-          Press F2 in any app to turn on the hands-free bar, then hold F8 and speak. Hover the bar to type instead, or switch it to Write for me to have NYXR type into the textbox you clicked. Typing “/” in a chat lists every command, and you can change the look by just asking (“change the theme to Rain”). <a href="/nyxr-5-1/">Introducing NYXR 5</a>.
+          Press F2 in any app to turn on the hands-free bar, then hold F8 and speak. Hover the bar to type instead, or switch it to Write for me to have NYXR type into the textbox you clicked. Typing “/” in a chat lists every command, and you can change the look by just asking (“change the theme to Rain”). <a href="/nyxr-5-2/">Introducing NYXR 5</a>.
         </p>
         <h3>Keep the flow</h3>
         <ul>
@@ -134,7 +135,7 @@ const resourceCopy = {
     content: (
       <>
         <p>
-          The screenshots show the actual NYXR 5 app (NYXR 5 and 5.1 builds), captured in a fresh data folder with the placeholder name “Alex”, never a user’s conversations or credentials. The product film shows the earlier NYXR 4 Qt application.
+          The screenshots show the actual NYXR 5 app (NYXR 5 builds), captured in a fresh data folder with the placeholder name “Alex”, never a user’s conversations or credentials. The product film shows the earlier NYXR 4 Qt application.
         </p>
         <p>
           The orbit-site project was written for these captures. The chat replies and the Neon Coin Catcher game are real outputs from Antigravity (Gemini Flash), the base model Auto uses. No microphone activity is depicted.
@@ -164,7 +165,7 @@ const resourceCopy = {
           control, voice, projects, skills, macros and intelligent provider routing together.
         </p>
         <p>
-          <a href="/nyxr-5-1/">NYXR 5</a> is the current NYXR: a new, lighter app around the engine that powered every NYXR 4 beta.
+          <a href="/nyxr-5-2/">NYXR 5</a> is the current NYXR: a new, lighter app around the engine that powered every NYXR 4 beta.
         </p>
         <p>
           This website is a product showcase based on the existing NYXR source and real application
@@ -312,6 +313,7 @@ export default function App() {
             'openjarvis',
             'games',
             'nyxr5',
+            'deskbuddy',
             'pricing',
             'not-found',
             'documentation',
@@ -372,7 +374,7 @@ export default function App() {
               .filter(
                 (p) =>
                   p.group === 'Intelligence' ||
-                  ['nyxr5', 'blog', 'demo', 'in-motion', 'gallery', 'download', 'updates', 'pricing'].includes(p.id),
+                  ['deskbuddy', 'nyxr5', 'blog', 'demo', 'in-motion', 'gallery', 'download', 'updates', 'pricing'].includes(p.id),
               )
               .map((p) => (
                 <a key={p.id} href={p.path}>
@@ -392,7 +394,7 @@ export default function App() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>NYXR 5.1 / WINDOWS</span>
+          <span>NYXR 5.2 / OFFICIALLY FRONTIER / WINDOWS</span>
           <button
             className="motion-toggle"
             aria-pressed={!motion}
@@ -422,6 +424,7 @@ function PageContent({ page, openShot }) {
       return (
         <>
           <Hero openShot={openShot} />
+          <DeskBuddyHome />
           <Nyxr5Intro />
           <SpeakStrip />
           <StatementReveal />
@@ -431,7 +434,6 @@ function PageContent({ page, openShot }) {
           <SayMarquee />
           <HomeEvolution />
           <LearningShowcase />
-          <PhoneShowcase />
           <FeatureStatus />
           <HowItWorks />
           <FirstSteps />
@@ -466,6 +468,8 @@ function PageContent({ page, openShot }) {
       return <Games />;
     case 'nyxr5':
       return <Nyxr5 />;
+    case 'deskbuddy':
+      return <DeskBuddy />;
     case 'blog':
       return <Blog />;
     case 'openjarvis':
@@ -521,7 +525,7 @@ function PageContent({ page, openShot }) {
 function PageDirectory({ current }) {
   const choices =
     current === 'overview'
-      ? ['nyxr5', 'coding', 'voice', 'games', 'personalization', 'gallery']
+      ? ['deskbuddy', 'nyxr5', 'coding', 'voice', 'games', 'personalization']
       : ['nyxr5', 'features', 'download'].filter((id) => id !== current);
   return (
     <section className="page-directory container" aria-labelledby="page-directory-title">

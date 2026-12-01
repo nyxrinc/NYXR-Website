@@ -1,9 +1,11 @@
 // One route per product area; also used to emit static hosting entry points.
 export const pages = [
-  {id:'nyxr5',path:'/nyxr-5-1/',label:'Introducing NYXR 5.1',group:'Discover',
-   description:'NYXR 5.1 reads your textbook page and solves the questions, checks its own maths and code, typesets maths, builds any kind of project and shows its cursor whenever it uses your PC. Measured, with honest numbers.'},
+  {id:'deskbuddy',path:'/deskbuddy/',label:'NYXR DeskBuddy',group:'Discover',
+   description:'New in NYXR 5.2: a Wi-Fi speaker with a microphone, built on an ESP32. Hold F8 on your PC and talk; NYXR does it and DeskBuddy answers. One-click setup, finds your PC by itself, measured on the real board.'},
+  {id:'nyxr5',path:'/nyxr-5-2/',label:'Introducing NYXR 5.2',group:'Discover',
+   description:'NYXR 5.2, Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, and homework from your real textbook page, answers that check themselves and a cursor you can see. Measured, with honest numbers.'},
   {id:'blog',path:'/blog/',label:'Blog',group:'Discover',
-   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. Starting with NYXR 5.1.'},
+   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. Starting with NYXR 5.2 and DeskBuddy.'},
   {id:'games',path:'/games/',label:'Game Studio',group:'Workspace',
    description:'Describe a game and play it. In NYXR 5, Game Studio works like an IDE: open a project folder, chat on the left, your game on the right, every version saved.'},
   {
@@ -28,7 +30,7 @@ export const pages = [
     label: 'Release notes',
     group: 'Release',
     description:
-      'NYXR 5.1 and every earlier release: what changed, exact download versions and honest test results.',
+      'NYXR 5.2 and every earlier release: what changed, exact download versions and honest test results.',
   },
   {
     id: 'students',
@@ -51,7 +53,7 @@ export const pages = [
     label: 'Home',
     group: 'Discover',
     description:
-      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.1 is here.',
+      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.2 is here: Officially Frontier, with NYXR DeskBuddy.',
   },
   {
     id: 'features',
@@ -59,7 +61,7 @@ export const pages = [
     label: 'Features',
     group: 'Discover',
     description:
-      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.1, each honestly labelled: available, new, next or planned.',
+      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.2, each honestly labelled: available, new, next or planned.',
   },
   {
     id: 'chat',
@@ -81,7 +83,7 @@ export const pages = [
     path: '/computer-use/',
     label: 'Computer use',
     group: 'Workspace',
-    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.1 you always see its cursor and a Stop button while it works.',
+    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.2 you always see its cursor and a Stop button while it works.',
   },
   {
     id: 'voice',
@@ -171,7 +173,7 @@ export const pages = [
     label: 'Download',
     group: 'Release',
     description:
-      'Download NYXR 5.1 for Windows: one-click install and a guided setup for your AI and voice. Also the Android Exhibition tester and the previous NYXR 4. Checksums and requirements.',
+      'Download NYXR 5.2 for Windows: one-click install and a guided setup for your AI and voice, plus the NYXR DeskBuddy firmware. Also the previous NYXR 4. Checksums and requirements.',
   },
   {
     id: 'documentation',

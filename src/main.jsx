@@ -14,6 +14,7 @@ import './styles/evolution.css';
 import './styles/games.css';
 import './styles/motion.css';
 import './styles/nyxr5.css';
+import './styles/deskbuddy.css';
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <RegionalPreferences>

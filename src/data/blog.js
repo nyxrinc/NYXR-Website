@@ -2,23 +2,100 @@
 
 export const posts = [
   {
-    id: 'nyxr-5-1',
+    id: 'nyxr-5-2',
+    date: '2026-12-02',
+    dateLabel: '2 December 2026',
+    tag: 'RELEASE · OFFICIALLY FRONTIER',
+    title: 'NYXR 5.2, Officially Frontier: we gave NYXR a body.',
+    summary:
+      'NYXR 5.2 brings NYXR DeskBuddy: a Wi-Fi speaker with its own microphone that we built on an ESP32. Hold F8 on your PC, talk to it, and the answer comes back from your desk. Here is how it works, the bug that taught us the most, and what we measured on the real board.',
+    sections: [
+      {
+        heading: 'What DeskBuddy is',
+        body: [
+          'DeskBuddy is five parts: an ESP32 DevKit (WROOM-32), an INMP441 microphone, a MAX98357A amplifier, a small 4 Ω speaker and a USB cable. It runs one MicroPython file. It does no AI itself: it is NYXR’s ears and voice, on your desk.',
+          'Hold F8 anywhere on your PC and DeskBuddy’s blue light comes on. Its microphone streams your voice to NYXR over Wi-Fi while you talk. NYXR transcribes it, handles it exactly like a typed message (instant commands, chats, reminders, using your computer, with the same approval cards on screen for anything risky) and sends the spoken reply back to DeskBuddy’s speaker.',
+          'Turn on exclusive voice routing and NYXR’s whole voice moves to DeskBuddy: chat replies, reminders, voice previews. The PC’s own mic and speakers stay out of it.',
+        ],
+      },
+      {
+        heading: 'Making F8 feel instant',
+        body: [
+          'DeskBuddy has no wake word and no button you need to reach. While idle it keeps one request open to NYXR, and NYXR answers it the moment F8 goes down, so recording starts in a few milliseconds instead of waiting for the next poll. A second request stays open while you hold F8, and NYXR answers it when you let go: that is DeskBuddy’s cue to stop.',
+        ],
+        table: {
+          caption: 'Measured on our own DeskBuddy, home Wi-Fi, 1 December 2026',
+          head: ['', 'Result'],
+          rows: [
+            ['Power on → Wi-Fi joined', '2 s'],
+            ['Power on → connected to NYXR', '10 s'],
+            ['“What time is it?”: voice received → spoken answer ready', '1.8 s'],
+            ['A question that needs the AI (“What is two plus two?”)', '4.6–8.6 s'],
+            ['A 3.0 s reply played on DeskBuddy', 'in 3.1 s (longest network wait 65 ms)'],
+          ],
+        },
+      },
+      {
+        heading: 'The bug that taught us the most',
+        body: [
+          'The first time DeskBuddy spoke on real hardware, it said about one second of a sentence, went quiet for ten, said another second, and so on. Everything worked in our simulator, so we measured the board itself over USB.',
+          'The answer was memory. The ESP32’s Wi-Fi radio needs a little internal memory for every packet it receives. Our firmware kept the microphone and the speaker switched on all the time, and their audio buffers had taken nearly all of it: 3.3 KB was left. Wi-Fi dropped packets, the network waited longer and longer before resending, and the speech came out in bursts.',
+        ],
+        table: {
+          caption: 'Downloading the same 6 s of speech to the board',
+          head: ['Audio hardware switched on', 'Result'],
+          rows: [
+            ['None', '188 KB in 0.5 s'],
+            ['Speaker only (the fix)', '6.0 s of speech played in 6.06 s, smooth'],
+            ['Microphone and speaker (the old firmware)', 'The connection timed out'],
+          ],
+        },
+        note: 'The fix was small once we could see it: DeskBuddy now switches the speaker on only while it speaks and the microphone only while it listens. The same lesson fixed an earlier crash, where Wi-Fi couldn’t even start because the audio buffers were created first. Now Wi-Fi starts first. DeskBuddy reports how smoothly every reply played, and Settings shows it, so a problem like this can’t hide again.',
+      },
+      {
+        heading: 'One click, start to finish',
+        body: [
+          'Setting up a microcontroller usually means an IDE, a COM port and editing code. In NYXR 5.2 you plug DeskBuddy in, type your Wi-Fi name and password once (add your phone hotspot too) and click Install on DeskBuddy. NYXR talks to MicroPython over USB, writes the firmware, checks every byte with a SHA-256 hash on the board, restarts it and waits until it joins Wi-Fi and connects. Your Wi-Fi passwords stay in Windows Credential Manager.',
+          'DeskBuddy also finds NYXR on its own. If your PC’s address changes, say on an exhibition hotspot, DeskBuddy asks the network where NYXR is. Only a NYXR with the same pairing token answers, and DeskBuddy checks that answer before trusting it.',
+        ],
+      },
+      {
+        heading: 'Safe on a shared hotspot',
+        body: [
+          'DeskBuddy talks to a small, separate server that NYXR runs on your network only while the connector is on. It needs the pairing token for every request, refuses web pages, and slows down anyone guessing tokens. It can only do what typing in the chat can do, so anything that needs your approval still waits on your screen. NYXR never changes your firewall by itself: Settings shows the exact rule, and Windows asks you first.',
+        ],
+      },
+      {
+        heading: 'Also in 5.2',
+        list: [
+          ['Your AI apps, one click', 'Settings → AI finds Claude Code, Codex and Antigravity on your PC and connects each one with a single click, through its own sign-in. NYXR never sees your login.'],
+          ['NYXR knows it is 5.2', 'Ask which version it is and what’s new, and it answers from the app itself.'],
+          ['Volume made for small speakers', 'DeskBuddy’s volume lives in Settings, with a Hear it button.'],
+          ['A health check in seconds', 'Plug DeskBuddy in and NYXR’s USB diagnostic shows its memory, Wi-Fi and playback speed.'],
+        ],
+      },
+    ],
+    sources:
+      'Measured on our own DeskBuddy (ESP32-WROOM-32, MicroPython 1.29) and a Windows 11 PC on home Wi-Fi, 1–2 December 2026. 30 automated DeskBuddy tests, including a simulated ESP32 that runs the real firmware, plus live end-to-end runs with real speech. Speech-to-text runs in the cloud (Groq Whisper); DeskBuddy itself does no AI.',
+  },
+  {
+    id: 'checks-its-own-work',
     date: '2026-11-24',
     dateLabel: '24 November 2026',
     tag: 'RELEASE',
-    title: 'NYXR 5.1: it reads your textbook, checks its own work, and shows you when it’s driving.',
+    title: 'It reads your textbook, checks its own work, and shows you when it’s driving.',
     summary:
-      'NYXR 5.1 solves homework from the real textbook page, catches its own mistakes in maths and code, and works with any project type. It also passed a security pressure test before release. Here is what we measured.',
+      'NYXR solves homework from the real textbook page, catches its own mistakes in maths and code, and works with any project type. It also passed a security pressure test before release. Here is what we measured.',
     sections: [
       {
         heading: 'Homework from the actual page',
         body: [
-          'Before 5.1, asking NYXR to solve “Ganita Manjari, class 9, page 185, Q1 and Q2” ended with it asking you to paste the questions. Search found the book, but NYXR could only read web pages, not the PDF, and it had no idea that printed page 185 isn’t PDF page 185.',
+          'Before this update, asking NYXR to solve “Ganita Manjari, class 9, page 185, Q1 and Q2” ended with it asking you to paste the questions. Search found the book, but NYXR could only read web pages, not the PDF, and it had no idea that printed page 185 isn’t PDF page 185.',
           'Now it downloads the official NCERT PDF and reads the book’s contents page to find the chapter that holds page 185 (Chapter 8 in Part I). It opens that chapter’s file, uses the printed page numbers to land on the right page, quotes the questions and works through them step by step. Nothing about the book is hard-coded: the chapter file names are worked out from the publisher’s own URLs and checked against each file’s page numbers.',
         ],
         table: {
           caption: 'The same request, before and after',
-          head: ['', 'NYXR 5 (preview.4)', 'NYXR 5.1'],
+          head: ['', 'Before', 'After'],
           rows: [
             ['“…ganita manjari (class 9 ncert) Page 185 Q. 1, and Q. 2”', 'Asked you to paste the questions', 'Q1: 48 and 128. Q2: −81 is the 35th term; 0 is the 8th term. Worked step by step.'],
             ['Time, first ask', '—', '71 s (downloading the NCERT PDFs)'],
@@ -31,19 +108,19 @@ export const posts = [
       {
         heading: 'Sharper answers from the same models',
         body: [
-          'NYXR 5.1 doesn’t switch you to a bigger model. Auto still uses each tool’s base model (Claude Code Haiku 5.5, Codex GPT-5.6 Luna, Antigravity Gemini Flash), and anything larger needs your yes. What changed is what NYXR does around the model. Hard maths is solved two ways and checked with a calculator, code is run before you see it, and rules like “exactly 10 words” are counted, with one rewrite if they’re missed.',
+          'NYXR doesn’t switch you to a bigger model. Auto still uses each tool’s base model (Claude Code Haiku 5.5, Codex GPT-5.6 Luna, Antigravity Gemini Flash), and anything larger needs your yes. What changed is what NYXR does around the model. Hard maths is solved two ways and checked with a calculator, code is run before you see it, and rules like “exactly 10 words” are counted, with one rewrite if they’re missed.',
           'We graded 93 questions by code, not by eye: class 9 maths, word problems, multi-step reasoning, coding, research, routing and instruction-following.',
         ],
         table: {
           caption: '93 questions, graded by code (23 November 2026)',
-          head: ['', 'Before', 'NYXR 5.1'],
+          head: ['', 'Before', 'After'],
           rows: [
             ['Claude Code · Haiku 5.5', '89/93 · 95.7%', '93/93 · 100%'],
             ['Codex · GPT-5.6 Luna', '90/93 · 96.8%', '93/93 · 100%'],
             ['Harness switched off vs on (Haiku 5.5, same day)', '91/94 · 96.8%', '75/75 · 100%'],
           ],
         },
-        note: 'Honest reading: both models were already strong on this work (95–97%). 5.1 removes the occasional slip, such as 5832 − 5000 written as 824, which the calculator check caught and fixed to 832. It is not a new model. With 93 questions, one item is about one point, so small differences are noise. The cost: hard maths now takes about 1.6–2.1 model calls and 13–26 seconds per question, against one call and 4–17 seconds before.',
+        note: 'Honest reading: both models were already strong on this work (95–97%). The harness removes the occasional slip, such as 5832 − 5000 written as 824, which the calculator check caught and fixed to 832. It is not a new model. With 93 questions, one item is about one point, so small differences are noise. The cost: hard maths now takes about 1.6–2.1 model calls and 13–26 seconds per question, against one call and 4–17 seconds before.',
       },
       {
         heading: 'Maths you can read',
@@ -70,7 +147,7 @@ export const posts = [
         note: 'The high-severity fixes: the make-it Python sandbox could be escaped; the Open button could run a program NYXR had made; and coding projects ran AI-written code with your full permissions. All three are closed. We also removed a 10–65 second freeze that hit any message containing words like “play” or “game”.',
       },
       {
-        heading: 'Everything else in 5.1',
+        heading: 'Everything else in that update',
         list: [
           ['A model picker in every chat', 'Each chat remembers its own model, base models first, with Copy, Regenerate and Edit-and-resend.'],
           ['Coding for any project', 'Websites, browser games, pygame games, desktop and CLI apps and more: 13 project types, each with a starter, a sandboxed run or preview, and checks that fit.'],
@@ -80,12 +157,12 @@ export const posts = [
           ['Real song AIs only', 'Song makers are listed only when the provider really has a music model, such as Google Lyria.'],
           ['See when NYXR is driving', 'Whenever NYXR uses your computer, its own cursor and a “NYXR is using your computer” banner appear, with a Stop button.'],
           ['Mission Control', 'Launch a multi-step task, watch each step, and approve the risky ones.'],
-          ['Small updates', 'From 5.1 on, updates download only the files that changed, signed and checked, instead of the whole app.'],
+          ['Small updates', 'Updates now download only the files that changed, signed and checked, instead of the whole app.'],
           ['A faster browser connector', 'Companion 2.0.7 keeps one connection open and reports its status clearly.'],
         ],
       },
     ],
     sources:
-      'Measured on a Windows 11 PC through NYXR’s own engine. Reasoning: 93-question set graded by code, method and every answer kept with the release. Homework: live runs of the exact request against ncert.nic.in. Security: the 5.1 pressure-test report.',
+      'Measured on a Windows 11 PC through NYXR’s own engine. Reasoning: 93-question set graded by code, method and every answer kept with the release. Homework: live runs of the exact request against ncert.nic.in. Security: the pressure-test report.',
   },
 ];

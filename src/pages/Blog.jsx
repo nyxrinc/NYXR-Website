@@ -75,9 +75,9 @@ export default function Blog() {
           <p className="blog-sources">{post.sources}</p>
           <div className="button-row">
             <Button href="/download/#nyxr5-preview" icon="download">
-              Download NYXR 5.1
+              Download NYXR 5.2
             </Button>
-            <Button href="/updates/#nyxr-5-1" secondary>
+            <Button href="/updates/#nyxr-5-2" secondary>
               Release notes
             </Button>
           </div>

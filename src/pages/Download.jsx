@@ -37,14 +37,13 @@ function Nyxr5Download() {
       <div className="nyxr5-download-copy">
         <span className="nyxr5-tag">WINDOWS · {preview.version.toUpperCase()}</span>
         <h2 id="nyxr5-download-title">
-          NYXR <span className="text-cyan">5.1</span>
+          NYXR <span className="text-cyan">5.2</span>
         </h2>
         <p>
-          Homework solved from your real textbook page, answers that check their own maths and code,
-          typeset equations, coding for any project type, Mission Control and a visible cursor whenever
-          NYXR uses your PC, plus everything from NYXR 5. One click installs it, no admin rights
-          needed; then a short setup picks your AI and tests your microphone and voice.{' '}
-          <a href="/nyxr-5-1/">What’s new in NYXR 5.1</a>.
+          Officially Frontier: NYXR DeskBuddy, a Wi-Fi speaker with a mic that you talk to with F8, plus
+          one-click connect for Claude Code, Codex and Antigravity, on top of everything NYXR already does. One
+          click installs it, no admin rights needed; then a short setup picks your AI and tests your
+          microphone and voice. <a href="/deskbuddy/">Meet DeskBuddy</a>.
         </p>
         <dl className="release-details">
           <div>
@@ -66,7 +65,7 @@ function Nyxr5Download() {
           icon="download"
           data-testid="nyxr5-download"
         >
-          Download NYXR 5.1
+          Download NYXR 5.2
         </Button>
         <div className="release-resource-links">
           <a href={preview.source.url} download={preview.source.filename}>
@@ -152,7 +151,7 @@ export default function Download() {
       <div className="download-copy" data-reveal>
         <Eyebrow>NYXR / DOWNLOAD</Eyebrow>
         <span className="release-status">
-          <i /> NYXR 5.1 AVAILABLE
+          <i /> NYXR 5.2 AVAILABLE · OFFICIALLY FRONTIER
         </span>
         <h1>
           Your core.
@@ -164,14 +163,13 @@ export default function Download() {
           NYXR do it for you, with the AI you already have or a free one.
         </p>
         <nav className="download-jump-links" aria-label="Downloads">
-          <a href="#nyxr5-preview">NYXR 5.1 for Windows</a>
+          <a href="#nyxr5-preview">NYXR 5.2 for Windows</a>
           <a href="#first-minutes">Your first minutes</a>
-          <a href="#android-companion">Android companion</a>
           <a href="#exhibition-test">Exhibition Test</a>
           <a href="#nyxr-4">Previous version</a>
         </nav>
-        <a className="text-link" href="/nyxr-5-1/">
-          See what NYXR 5.1 can do <Icon size={16} />
+        <a className="text-link" href="/deskbuddy/">
+          Meet NYXR DeskBuddy <Icon size={16} />
         </a>
       </div>
       <Nyxr5Download />

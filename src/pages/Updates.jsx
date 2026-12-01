@@ -12,7 +12,21 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-1-4">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.0 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
+        <h2>Officially Frontier: NYXR gets a body. Meet DeskBuddy.</h2>
+        <p><a href="/deskbuddy/">NYXR DeskBuddy</a> is a small Wi-Fi speaker with its own microphone, built on an ESP32. Hold F8
+          anywhere on your PC and talk: DeskBuddy listens, NYXR does it, and the answer comes back from DeskBuddy’s speaker.
+          With exclusive voice routing, every reply and reminder NYXR speaks plays there too. Setup is one click over USB
+          (NYXR writes and checks the firmware for you), DeskBuddy finds your PC by itself on a new Wi-Fi or hotspot, and
+          it talks only to NYXR, with a pairing token.</p>
+        <p>Also new: Settings → AI finds Claude Code, Codex and Antigravity on your PC and connects each with one click,
+          through its own sign-in. And NYXR now knows it is 5.2. If you already have NYXR 5, this arrives as a small update;
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <details className="earlier-releases">
+        <summary>Earlier releases</summary>
+      <article className="update-entry" id="nyxr-5-1-4">
         <header><span className="release-channel">NYXR 5.1 / 5.1.4 · WINDOWS</span><time dateTime="2026-11-30">30 NOVEMBER 2026</time></header>
         <h2>Projects that work like a coding app, every model, and Google sign-in.</h2>
         <p>Projects is rebuilt: your conversation is the main column, the prompt box and model sit at the bottom, and a
@@ -464,6 +478,7 @@ export default function Updates() {
           Current Windows download
         </Button>
       </article>
+      </details>
     </section>
   );
 }

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { pages } from '../data/pages';
 import Icon from './Icon';
 
-const primary = ['overview', 'nyxr5', 'features', 'coding', 'voice', 'phone', 'providers', 'pricing'];
+const primary = ['overview', 'deskbuddy', 'nyxr5', 'features', 'coding', 'voice', 'providers', 'pricing'];
 export default function Navigation({ page }) {
   const [open, setOpen] = useState(false),
     [browse, setBrowse] = useState(false),
@@ -94,10 +94,12 @@ export default function Navigation({ page }) {
                 aria-current={page.id === id ? 'page' : undefined}
                 onClick={() => setOpen(false)}
               >
-                {id === 'nyxr5' ? (
+                {id === 'deskbuddy' ? (
                   <>
-                    NYXR 5.1<b className="nav-new">NEW</b>
+                    DeskBuddy<b className="nav-new">NEW</b>
                   </>
+                ) : id === 'nyxr5' ? (
+                  'NYXR 5.2'
                 ) : id === 'coding'
                   ? 'Coding'
                   : id === 'providers'

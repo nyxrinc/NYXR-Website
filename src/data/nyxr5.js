@@ -1,5 +1,5 @@
 // NYXR 5: what is built today, compared honestly with the first NYXR 4 build.
-// NYXR 5.1 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
+// NYXR 5.2 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
 import release from './nyxr5-release.json';
 
 export const nyxr5Release = release;
@@ -7,8 +7,8 @@ export const nyxr5Size = `${Math.round(release.installer.bytes / 1_000_000)} MB`
 export const nyxr5 = {
   status: 'AVAILABLE NOW',
   statusNote:
-    'NYXR 5.1 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over NYXR 5 previews and shares your chats and settings with NYXR 4. From 5.1 on, updates download only what changed.',
-  date: '24 November 2026',
+    'NYXR 5.2 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
+  date: '2 December 2026',
 };
 
 // The first NYXR 4 build (an early single-file alpha, labelled "OS v3.5" inside) vs NYXR 5 today.
@@ -32,11 +32,11 @@ export const comparison = [
     'Home with a living NYXR core, three themes with a core each (Midnight, Nexus Pro, Nemesis), and a layout that works down to phone width.'],
   ['At rest', 'CPU, memory and disk gauges refreshing all the time.',
     'About zero CPU when idle. Animations pause when you look away.'],
-  ['Phone', 'None.', 'Pair an Android phone with a five-digit code.'],
+  ['Your desk', 'None.', 'NYXR DeskBuddy: a Wi-Fi speaker with a mic. Hold F8 and talk; the answer comes from your desk.'],
   ['Memory', 'A session file with the last few messages.', 'Memory, notes and custom instructions you can read and change.'],
 ];
 
-// New in NYXR 5.1, each one something you can do today.
+// Inside NYXR 5.2, each one something you can do today.
 export const highlights51 = [
   {
     icon: 'nodes',
@@ -76,7 +76,7 @@ export const highlights51 = [
   },
 ];
 
-// Measured for 5.1 (details and method on the blog).
+// Measured (details and method on the blog).
 export const measured51 = [
   ['93/93', 'questions right on base models, up from 89 and 90'],
   ['71 s', 'to solve page 185 from the official NCERT PDF; 29 s when asked again'],
@@ -84,7 +84,7 @@ export const measured51 = [
   ['114 → 12', 'known vulnerabilities in NYXR’s Python packages'],
 ];
 
-// The headline changes from NYXR 5, still there in 5.1.
+// The headline changes from NYXR 5, still there in 5.2.
 export const highlights = [
   {
     icon: 'code',
@@ -128,21 +128,21 @@ export const highlights = [
 export const shots = [
   {
     src: '/screenshots/nyxr51-slides.webp',
-    alt: 'NYXR 5.1 Studio Slides tab showing a generated bakery deck in the Warm style, with Download .pptx and style choices',
-    caption: 'New in 5.1: Slides in Studio, any topic, any style.',
+    alt: 'NYXR Studio Slides tab showing a generated bakery deck in the Warm style, with Download .pptx and style choices',
+    caption: 'Slides in Studio, any topic, any style.',
     width: 1376,
     height: 814,
   },
   {
     src: '/screenshots/nyxr51-mission.webp',
-    alt: 'NYXR 5.1 Mission Control with a three-step plan: two reminders done and a message step waiting for approval',
-    caption: 'New in 5.1: Mission Control runs multi-step tasks.',
+    alt: 'NYXR Mission Control with a three-step plan: two reminders done and a message step waiting for approval',
+    caption: 'Mission Control runs multi-step tasks.',
     width: 1296,
     height: 734,
   },
   {
     src: '/screenshots/nyxr51-approvals.webp',
-    alt: 'NYXR 5.1 Mission Control approvals tab: a WhatsApp message step waiting with Approve and Reject buttons',
+    alt: 'NYXR Mission Control approvals tab: a WhatsApp message step waiting with Approve and Reject buttons',
     caption: 'Risky steps wait for your OK.',
     width: 1296,
     height: 734,
@@ -198,5 +198,5 @@ export const timeline = [
   ['First NYXR 4 build', 'A single-file alpha: one window, one model, a HUD and a terminal.'],
   ['NYXR 4 betas 1–6', 'Coding, voice, Write for me, Game Studio, Student, music, pictures, Companion, signed-in providers.'],
   ['NYXR 5', 'A new, lighter app around the same engine: a living core, Game Studio IDE, the hands-free bar, instant commands and a one-click installer with guided setup.'],
-  ['NYXR 5.1', 'Homework from the real textbook page, answers that check themselves, typeset maths, any project type, Mission Control, a visible cursor when NYXR drives, and small signed updates.'],
+  ['NYXR 5.2', 'Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, homework from the real textbook page, answers that check themselves, typeset maths, any project type, Mission Control, a visible cursor when NYXR drives, and small signed updates.'],
 ];

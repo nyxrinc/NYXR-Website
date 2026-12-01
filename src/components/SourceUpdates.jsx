@@ -57,7 +57,7 @@ export default function SourceUpdates({ page, all = false }) {
             key={item.id}
             id={item.id === 'background-replies' ? 'background-replies' : undefined}
           >
-            {item.nyxr51 ? <span className="nyxr5-tag">NEW IN NYXR 5.1</span> : item.nyxr5 && <span className="nyxr5-tag">NYXR 5</span>}
+            {item.nyxr51 ? <span className="nyxr5-tag">IN NYXR 5.2</span> : item.nyxr5 && <span className="nyxr5-tag">NYXR 5</span>}
             <span className="source-feature-icon">
               <Icon name={item.icon} size={23} />
             </span>
@@ -118,7 +118,7 @@ export function HomeEvolution() {
           </a>
         ))}
         <span className="evolution-caption">
-          NYXR 5 · PREVIEW DOWNLOAD · <a href="/nyxr-5-1/">Introducing NYXR 5</a> ·{' '}
+          NYXR 5 · PREVIEW DOWNLOAD · <a href="/nyxr-5-2/">Introducing NYXR 5</a> ·{' '}
           <a href="/download/">Compare downloads</a>
         </span>
       </div>

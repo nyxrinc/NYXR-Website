@@ -8,12 +8,12 @@ export default function Hero({ openShot }) {
       <div className="hero-atmosphere" />
       <div className="hero-topline container">
         <span>THE HEART OF YOUR WINDOWS WORKSPACE.</span>
-        <a href="/nyxr-5-1/">
-          <i className="status-dot" /> NYXR 5.1 IS HERE · SEE WHAT’S NEW →
+        <a href="/deskbuddy/">
+          <i className="status-dot" /> NYXR 5.2 IS HERE · MEET DESKBUDDY →
         </a>
       </div>
       <div className="hero-copy">
-        <Eyebrow>NYXR 5.1 / SMARTER, AND YOURS TO WATCH</Eyebrow>
+        <Eyebrow>NYXR 5.2 / OFFICIALLY FRONTIER</Eyebrow>
         <h1 id="hero-title">
           NYXR
           <span className="title-star" aria-hidden="true">
@@ -25,15 +25,15 @@ export default function Hero({ openShot }) {
         </h2>
         <p>
           Your own AI command center for Windows. Speak an idea, build any project, automate a
-          routine or solve tonight’s homework from the real textbook page. Answers that check
-          themselves, and a cursor you can see whenever NYXR is at work.
+          routine or solve tonight’s homework from the real textbook page. And now NYXR lives on your
+          desk too: hold F8, talk to DeskBuddy, and it answers out loud.
         </p>
         <div className="button-row">
           <Button href="/download/">
-            Download NYXR 5.1 <span className="sr-only">for Windows</span>
+            Download NYXR 5.2 <span className="sr-only">for Windows</span>
           </Button>
-          <Button href="/demo/" secondary>
-            See NYXR in action
+          <Button href="/deskbuddy/" secondary>
+            Meet DeskBuddy
           </Button>
         </div>
         <div className="hero-product-note">
@@ -44,7 +44,7 @@ export default function Hero({ openShot }) {
       </div>
       <div className="hero-stage container">
         <div className="stage-coordinate coord-left">
-          N / 05.1
+          N / 05.2
           <br />
           WINDOWS DESKTOP ENVIRONMENT
         </div>

@@ -12,7 +12,19 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-3">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-4">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.4 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
+        <h2>DeskBuddy away from home. NYXR runs its Wi-Fi and says what’s wrong.</h2>
+        <p>Settings → NYXR DeskBuddy Connector now has <strong>Start hotspot</strong>. Type the Wi-Fi name and password{' '}
+          <a href="/deskbuddy/">DeskBuddy</a> was set up with, and NYXR runs a Windows Mobile Hotspot with exactly that name
+          on 2.4 GHz. It shows when DeskBuddy joins and keeps the hotspot on while NYXR runs, also after a restart or update.
+          Your PC keeps its own internet. While DeskBuddy isn’t connected, one line says why: another PC’s pairing code,
+          hotspot off, the wrong name, 5 GHz, or the firewall.</p>
+        <p>With Exclusive voice routing on, NYXR no longer goes quiet when DeskBuddy isn’t connected. It uses your PC’s mic
+          and speakers until DeskBuddy is back. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-3">
         <header><span className="release-channel">NYXR 5.2 / 5.2.3 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
         <h2>Move DeskBuddy with a pairing code. Any firmware, no cable.</h2>
         <p>On the PC DeskBuddy was set up on, click <strong>Copy this PC’s code</strong> in Settings → NYXR DeskBuddy Connector.

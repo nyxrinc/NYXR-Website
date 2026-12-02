@@ -113,7 +113,8 @@ export default function DeskBuddy() {
           </div>
           <p className="nyxr5-note">
             DeskBuddy is a do-it-yourself device: the parts list, wiring and firmware are below, and NYXR
-            installs the firmware for you over USB. Another PC can then pair with it over Wi-Fi, no cable needed.
+            installs the firmware for you over USB. Another PC can then pair with it over Wi-Fi, no cable needed,
+            and away from home NYXR can run DeskBuddy’s Wi-Fi as a hotspot from your PC.
           </p>
         </div>
         <div className="deskbuddy-hero-device" aria-hidden="false">

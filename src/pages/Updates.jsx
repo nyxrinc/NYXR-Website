@@ -12,7 +12,16 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-2">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-3">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.3 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
+        <h2>Move DeskBuddy with a pairing code. Any firmware, no cable.</h2>
+        <p>On the PC DeskBuddy was set up on, click <strong>Copy this PC’s code</strong> in Settings → NYXR DeskBuddy Connector.
+          On another PC, paste it under “DeskBuddy set up on another PC?” and DeskBuddy finds that PC by itself on a Wi-Fi it
+          knows. It works with the firmware already on your board. If that Wi-Fi isn’t nearby, the new PC can run a Mobile Hotspot
+          with the same name and password. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-2">
         <header><span className="release-channel">NYXR 5.2 / 5.2.2 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
         <h2>DeskBuddy pairs over Wi-Fi. No USB needed on your other PC.</h2>
         <p>When <a href="/deskbuddy/">DeskBuddy</a> can’t reach the PC it was set up on, it asks your Wi-Fi network to pair.

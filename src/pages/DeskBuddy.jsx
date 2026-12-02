@@ -179,7 +179,9 @@ export default function DeskBuddy() {
           <p>
             Wire it up, plug it into your PC, then open NYXR → Settings → NYXR DeskBuddy Connector, type
             your Wi-Fi and click <strong>Install on DeskBuddy</strong>. NYXR copies the firmware, checks
-            it, restarts the board and waits until it is connected.
+            it, restarts the board and waits until it is connected. Plug it in whenever you like: NYXR notices.
+            If Windows doesn’t see the board, <strong>Check for hardware changes</strong> and <strong>Reset USB</strong> are
+            right there.
           </p>
         </header>
         <div className="db-build" data-reveal>

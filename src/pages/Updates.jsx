@@ -12,7 +12,17 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-1">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.1 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
+        <h2>Your AI apps, found wherever they live. Updates in pieces, in one click.</h2>
+        <p>NYXR now finds Claude Code, Codex and Antigravity where their desktop apps keep them, and notices an app you
+          install while NYXR is open. If only part of an app is there, it says what’s missing instead of “Not installed”.</p>
+        <p>Updates now download only the pieces that changed. NYXR’s engine programs share almost all their bytes, so a
+          typical engine fix drops from about 300 MB to around 10 MB, and every piece is checked against NYXR’s signed list.
+          Settings → Updates → <strong>Update now</strong> downloads, checks and restarts by itself. From 5.2.0 this update
+          arrives inside the app as a one-time ~70 MB download; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2">
         <header><span className="release-channel">NYXR 5.2 / 5.2.0 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
         <h2>Officially Frontier: NYXR gets a body. Meet DeskBuddy.</h2>
         <p><a href="/deskbuddy/">NYXR DeskBuddy</a> is a small Wi-Fi speaker with its own microphone, built on an ESP32. Hold F8

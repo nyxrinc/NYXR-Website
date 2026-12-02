@@ -12,7 +12,18 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-1">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-2">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.2 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
+        <h2>DeskBuddy pairs over Wi-Fi. No USB needed on your other PC.</h2>
+        <p>When <a href="/deskbuddy/">DeskBuddy</a> can’t reach the PC it was set up on, it asks your Wi-Fi network to pair.
+          Any NYXR there with the DeskBuddy connector on shows “A DeskBuddy wants to pair with this PC”. Click <strong>Pair</strong>
+          and it switches over in a few seconds. Nothing is shared until you click, and a later USB install replaces the pairing.
+          It needs DeskBuddy firmware 1.4, installed once over USB from the PC it already works with.</p>
+        <p>NYXR also keeps listening for DeskBuddy after Windows reports a missed network reply. From NYXR 5.2.1 this is an
+          <strong>Update now</strong> in Settings → Updates that downloads only the changed pieces. From 5.2.0 it arrives inside the app too.
+          Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-1">
         <header><span className="release-channel">NYXR 5.2 / 5.2.1 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
         <h2>Your AI apps, found wherever they live. Updates in pieces, in one click.</h2>
         <p>NYXR now finds Claude Code, Codex and Antigravity where their desktop apps keep them, and notices an app you

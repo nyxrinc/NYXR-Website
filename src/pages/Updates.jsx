@@ -12,7 +12,19 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-5">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-6">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.6 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
+        <h2>Change any API key. Typing that comes out exactly. A new Cobalt look.</h2>
+        <p>Settings → <strong>API keys</strong> now lists every key NYXR uses: Gemini, Groq, Fish Audio, ElevenLabs, OpenRouter,
+          the other chat services and Cloudflare for music. Each row says what it’s for. Add, change or remove any of them, and
+          the new key is used straight away. Chat and Groq keys are tested first, so a half-copied key isn’t saved silently.
+          A Groq key saved there now powers voice typing, F8 and <a href="/deskbuddy/">DeskBuddy</a>, and voice errors say what
+          really failed: no key, a refused key, a used-up limit, or no internet.</p>
+        <p>“Open Notepad and type …” now puts the whole text in at once and reads it back, so names come out exactly as said.
+          And there’s a new <strong>Cobalt</strong> theme: deep cobalt-blue glass with gold highlights. From NYXR 5.2.1 this is a
+          small <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-5">
         <header><span className="release-channel">NYXR 5.2 / 5.2.5 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
         <h2>DeskBuddy on USB, even when Windows misses it.</h2>
         <p>Plug <a href="/deskbuddy/">DeskBuddy</a> in at any time: while the one-click setup is open, NYXR watches for it and

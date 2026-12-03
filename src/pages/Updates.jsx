@@ -12,7 +12,18 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-8">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-9">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.9 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
+        <h2>NYXR looks at your screen before it acts.</h2>
+        <p>After a YouTube search, “play the first video” now plays the first video (ads skipped) instead of searching for “the
+          first video”. For things like “open the first result”, “click subscribe” or a few clicks in Calculator, NYXR reads what’s on
+          screen, does one step, and looks again before the next. It says it’s done only from what it can see, and Stop ends it anytime.</p>
+        <p>“Pause it”, “mute”, “go back” and “scroll down” take a second or two with no AI and are checked on screen. After NYXR
+          clicks, your mouse pointer goes back where it was, and the Stop pill no longer jumps away as you reach for it. From NYXR
+          5.2.1 this is a small <strong>Update now</strong> in Settings → Updates. Otherwise{' '}
+          <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-8">
         <header><span className="release-channel">NYXR 5.2 / 5.2.8 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
         <h2>Updates that install with Chrome open. Ctrl+Alt+A with Claude Code and Codex.</h2>
         <p>Chrome keeps one of NYXR’s helpers running, and it held a file an update had to replace. Windows refused, so NYXR

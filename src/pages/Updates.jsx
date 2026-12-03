@@ -12,7 +12,17 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-6">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-7">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.7 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
+        <h2>See what needs a key, and check your keys in one click.</h2>
+        <p>The Welcome screen has a new <strong>Check-up</strong> step, and Settings has <strong>What needs a key</strong>. Each part
+          of NYXR (chat, voice typing, spoken replies, pictures, code, music, PC control and the microphone) shows as Ready, Not
+          set up or Problem, with what turns it on and a button to add it right there. A pasted key is tested before it’s saved.</p>
+        <p>The check-up tests every saved key at once, in a second or two, without charging anything, and says exactly what’s
+          wrong: a refused key, used-up credit, no internet, or no microphone. From NYXR 5.2.1 this is a small{' '}
+          <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-6">
         <header><span className="release-channel">NYXR 5.2 / 5.2.6 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
         <h2>Change any API key. Typing that comes out exactly. A new Cobalt look.</h2>
         <p>Settings → <strong>API keys</strong> now lists every key NYXR uses: Gemini, Groq, Fish Audio, ElevenLabs, OpenRouter,

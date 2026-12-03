@@ -12,7 +12,18 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-2-7">
+      <article className="update-entry latest-source-entry" id="nyxr-5-2-8">
+        <header><span className="release-channel">NYXR 5.2 / 5.2.8 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
+        <h2>Updates that install with Chrome open. Ctrl+Alt+A with Claude Code and Codex.</h2>
+        <p>Chrome keeps one of NYXR’s helpers running, and it held a file an update had to replace. Windows refused, so NYXR
+          quietly kept the old version and offered the same update again after a restart. NYXR now closes its own helpers
+          before updating, and if an update still can’t go in, Settings → Updates says which file was busy and what to close.</p>
+        <p>Asking about your screen with Ctrl+Alt+A now works with Claude Code (Haiku, Sonnet, Opus) and Codex (GPT Luna): both
+          get the picture with your question. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
+          if 5.2.7 kept coming back after a restart, close Chrome once first. Otherwise{' '}
+          <a href="/download/#nyxr5-preview">download NYXR 5.2</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-2-7">
         <header><span className="release-channel">NYXR 5.2 / 5.2.7 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
         <h2>See what needs a key, and check your keys in one click.</h2>
         <p>The Welcome screen has a new <strong>Check-up</strong> step, and Settings has <strong>What needs a key</strong>. Each part

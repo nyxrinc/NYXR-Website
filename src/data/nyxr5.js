@@ -1,14 +1,15 @@
 // NYXR 5: what is built today, compared honestly with the first NYXR 4 build.
-// NYXR 5.2 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
+// NYXR 5.3 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
 import release from './nyxr5-release.json';
 
 export const nyxr5Release = release;
+export const cobaltSite = 'https://cobalt-browser.vercel.app/';
 export const nyxr5Size = `${Math.round(release.installer.bytes / 1_000_000)} MB`;
 export const nyxr5 = {
   status: 'AVAILABLE NOW',
   statusNote:
-    'NYXR 5.2 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
-  date: '2 December 2026',
+    'NYXR 5.3 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
+  date: '20 December 2026',
 };
 
 // The first NYXR 4 build (an early single-file alpha, labelled "OS v3.5" inside) vs NYXR 5 today.
@@ -22,7 +23,7 @@ export const comparison = [
   ['Doing things on your PC', 'Mouse and keyboard scripting from screenshots, up to 16 steps.',
     'Windows-Use with verification, Mission Control for multi-step tasks with approvals, and NYXR’s own cursor plus a Stop button on screen whenever it works.'],
   ['Browser & messages', 'A local Chrome link and one hard-wired WhatsApp flow behind an “authorize” box.',
-    'The Chrome companion, web research with real sources, and scoped Background Replies you approve.'],
+    'Cobalt, a browser NYXR can work in for you, the Chrome companion, web research with real sources, and scoped Background Replies you approve.'],
   ['Voice', 'None.',
     'A hands-free bar: hold F8 in any app to talk, or type in it. Write for me types into any textbox you click, grammar-checked. Wake phrase and spoken replies.'],
   ['Making things', 'None.',
@@ -36,7 +37,7 @@ export const comparison = [
   ['Memory', 'A session file with the last few messages.', 'Memory, notes and custom instructions you can read and change.'],
 ];
 
-// Inside NYXR 5.2, each one something you can do today.
+// Inside NYXR 5.3, each one something you can do today.
 export const highlights51 = [
   {
     icon: 'nodes',
@@ -84,7 +85,7 @@ export const measured51 = [
   ['114 → 12', 'known vulnerabilities in NYXR’s Python packages'],
 ];
 
-// The headline changes from NYXR 5, still there in 5.2.
+// The headline changes from NYXR 5, still there in 5.3.
 export const highlights = [
   {
     icon: 'code',
@@ -199,4 +200,5 @@ export const timeline = [
   ['NYXR 4 betas 1–6', 'Coding, voice, Write for me, Game Studio, Student, music, pictures, Companion, signed-in providers.'],
   ['NYXR 5', 'A new, lighter app around the same engine: a living core, Game Studio IDE, the hands-free bar, instant commands and a one-click installer with guided setup.'],
   ['NYXR 5.2', 'Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, homework from the real textbook page, answers that check themselves, typeset maths, any project type, Mission Control, a visible cursor when NYXR drives, and small signed updates.'],
+  ['NYXR 5.3', 'With Cobalt: a browser of its own that NYXR can open, read and fill in for you, with every change checked and a Stop button in reach.'],
 ];

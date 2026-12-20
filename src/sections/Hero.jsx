@@ -1,6 +1,7 @@
 import Core from '../components/Core';
 import Icon from '../components/Icon';
 import { Button, Eyebrow, Shot } from '../components/Primitives';
+import { cobaltSite } from '../data/nyxr5';
 export default function Hero({ openShot }) {
   return (
     <section className="hero" id="overview" aria-labelledby="hero-title">
@@ -8,12 +9,12 @@ export default function Hero({ openShot }) {
       <div className="hero-atmosphere" />
       <div className="hero-topline container">
         <span>THE HEART OF YOUR WINDOWS WORKSPACE.</span>
-        <a href="/deskbuddy/">
-          <i className="status-dot" /> NYXR 5.2 IS HERE · MEET DESKBUDDY →
+        <a href="/nyxr-5-3/">
+          <i className="status-dot" /> NYXR 5.3 IS HERE · WITH COBALT →
         </a>
       </div>
       <div className="hero-copy">
-        <Eyebrow>NYXR 5.2 / OFFICIALLY FRONTIER</Eyebrow>
+        <Eyebrow>NYXR 5.3 / WITH COBALT</Eyebrow>
         <h1 id="hero-title">
           NYXR
           <span className="title-star" aria-hidden="true">
@@ -25,15 +26,15 @@ export default function Hero({ openShot }) {
         </h2>
         <p>
           Your own AI command center for Windows. Speak an idea, build any project, automate a
-          routine or solve tonight’s homework from the real textbook page. And now NYXR lives on your
-          desk too: hold F8, talk to DeskBuddy, and it answers out loud.
+          routine or solve tonight’s homework from the real textbook page. And now NYXR has a
+          browser of its own: ask, and it works in Cobalt while you watch.
         </p>
         <div className="button-row">
           <Button href="/download/">
-            Download NYXR 5.2 <span className="sr-only">for Windows</span>
+            Download NYXR 5.3 <span className="sr-only">for Windows</span>
           </Button>
-          <Button href="/deskbuddy/" secondary>
-            Meet DeskBuddy
+          <Button href={cobaltSite} secondary>
+            Meet Cobalt
           </Button>
         </div>
         <div className="hero-product-note">
@@ -44,7 +45,7 @@ export default function Hero({ openShot }) {
       </div>
       <div className="hero-stage container">
         <div className="stage-coordinate coord-left">
-          N / 05.2
+          N / 05.3
           <br />
           WINDOWS DESKTOP ENVIRONMENT
         </div>

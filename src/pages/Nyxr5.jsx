@@ -2,9 +2,9 @@ import Core from '../components/Core';
 import Icon from '../components/Icon';
 import { Button, Eyebrow } from '../components/Primitives';
 import { DeskBuddyHome } from './DeskBuddy';
-import { carriesOver, comparison, highlights, highlights51, measured51, nyxr5, shots, timeline } from '../data/nyxr5';
+import { carriesOver, cobaltSite, comparison, highlights, highlights51, measured51, nyxr5, shots, timeline } from '../data/nyxr5';
 
-/** Introducing NYXR 5.2: what is new, what we measured, and how it grew from the first NYXR 4 build. */
+/** Introducing NYXR 5.3: what is new, what we measured, and how it grew from the first NYXR 4 build. */
 export default function Nyxr5() {
   return (
     <div className="nyxr5-page">
@@ -12,25 +12,25 @@ export default function Nyxr5() {
         <div className="nyxr5-hero-copy" data-reveal>
           <Eyebrow>NYXR / INTRODUCING</Eyebrow>
           <span className="nyxr5-status">
-            <i /> NYXR 5.2 · {nyxr5.status}
+            <i /> NYXR 5.3 · {nyxr5.status}
           </span>
           <h1 id="nyxr5-title">
-            Introducing <span className="text-cyan">NYXR 5.2.</span>
+            Introducing <span className="text-cyan">NYXR 5.3.</span>
           </h1>
-          <h2>Officially Frontier.</h2>
+          <h2>With Cobalt.</h2>
           <p>
-            NYXR 5.2 steps off the screen: NYXR DeskBuddy is a Wi-Fi speaker with a mic that you talk to
-            by holding F8, and the answer comes from your desk. Claude Code, Codex and Antigravity now
-            connect with one click. And everything inside is still here: it reads your actual textbook
+            NYXR 5.3 has a browser of its own. Turn on Cobalt mode and ask: NYXR opens the page, reads it,
+            fills in the form and checks the result while you watch. NYXR DeskBuddy still answers from your
+            desk, and everything inside is still here: it reads your actual textbook
             page, checks its own maths and code, builds any kind of project and shows its cursor whenever
             it uses your computer.
           </p>
           <div className="button-row">
             <Button href="/download/#nyxr5-preview" icon="download">
-              Download NYXR 5.2
+              Download NYXR 5.3
             </Button>
-            <Button href="/deskbuddy/" secondary>
-              Meet DeskBuddy
+            <Button href={cobaltSite} secondary>
+              Meet Cobalt
             </Button>
           </div>
           <p className="nyxr5-note">{nyxr5.statusNote}</p>
@@ -42,7 +42,27 @@ export default function Nyxr5() {
             <i />
           </div>
           <Core />
-          <span className="nyxr5-five">5.2</span>
+          <span className="nyxr5-five">5.3</span>
+        </div>
+      </section>
+
+      <section className="nyxr5-gallery container" id="cobalt" aria-labelledby="cobalt-title">
+        <header data-reveal>
+          <Eyebrow>NEW / COBALT</Eyebrow>
+          <h2 id="cobalt-title">A browser NYXR can work in.</h2>
+          <p>
+            Cobalt is our free Chromium browser for Windows: tabs down the side, six moving themes and a
+            built-in shield. Say “turn on Cobalt mode” and NYXR can open tabs, read pages, click and fill in
+            forms there. It looks at the page again after each change, and a Stop button is always in reach.
+          </p>
+        </header>
+        <figure data-reveal style={{ margin: '28px 0 0' }}>
+          <a href={cobaltSite}>
+            <img src="/screenshots/cobalt.webp" alt="Cobalt’s new tab page in the Midnight theme, with tabs in a sidebar and a search box over a night lake" width="1440" height="900" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 16 }} />
+          </a>
+        </figure>
+        <div className="button-row" style={{ marginTop: 28 }}>
+          <Button href={cobaltSite}>See Cobalt’s website</Button>
         </div>
       </section>
 
@@ -52,8 +72,8 @@ export default function Nyxr5() {
 
       <section className="nyxr5-highlights container" aria-labelledby="nyxr51-highlights-title">
         <header data-reveal>
-          <Eyebrow>INSIDE 5.2</Eyebrow>
-          <h2 id="nyxr51-highlights-title">Six things NYXR 5.2 does that the first NYXR 5 couldn’t.</h2>
+          <Eyebrow>INSIDE 5.3</Eyebrow>
+          <h2 id="nyxr51-highlights-title">Six things NYXR 5.3 does that the first NYXR 5 couldn’t.</h2>
         </header>
         <div className="nyxr5-grid">
           {highlights51.map((h, i) => (
@@ -131,23 +151,23 @@ export default function Nyxr5() {
       <section className="nyxr5-compare container" id="what-changed" aria-labelledby="nyxr5-compare-title">
         <header data-reveal>
           <Eyebrow>THEN / NOW</Eyebrow>
-          <h2 id="nyxr5-compare-title">From the first NYXR 4 build to NYXR 5.2.</h2>
+          <h2 id="nyxr5-compare-title">From the first NYXR 4 build to NYXR 5.3.</h2>
           <p>
             The first NYXR 4 build was a single Python file: one window, one model, a HUD and a
             command terminal. Here is what each part became, side by side.
           </p>
         </header>
-        <div className="nyxr5-table" role="table" aria-label="First NYXR 4 build compared with NYXR 5.2">
+        <div className="nyxr5-table" role="table" aria-label="First NYXR 4 build compared with NYXR 5.3">
           <div className="nyxr5-row nyxr5-row-head" role="row">
             <span role="columnheader">Area</span>
             <span role="columnheader">First NYXR 4 build</span>
-            <span role="columnheader">NYXR 5.2</span>
+            <span role="columnheader">NYXR 5.3</span>
           </div>
           {comparison.map(([area, then, now]) => (
             <div className="nyxr5-row" role="row" key={area} data-reveal>
               <span role="rowheader">{area}</span>
               <span role="cell" data-label="First NYXR 4 build" className={then === 'None.' ? 'nyxr5-none' : ''}>{then}</span>
-              <span role="cell" data-label="NYXR 5.2">{now}</span>
+              <span role="cell" data-label="NYXR 5.3">{now}</span>
             </div>
           ))}
         </div>
@@ -163,7 +183,7 @@ export default function Nyxr5() {
           </h2>
           <p>
             NYXR 5 did not start over. The engine behind every NYXR 4 beta runs inside it, so
-            everything you rely on comes along, and 5.2 makes that engine sharper.
+            everything you rely on comes along, and 5.3 makes that engine sharper.
           </p>
         </div>
         <ul>
@@ -177,7 +197,7 @@ export default function Nyxr5() {
 
       <section className="nyxr5-timeline container" aria-labelledby="nyxr5-timeline-title">
         <Eyebrow>HOW WE GOT HERE</Eyebrow>
-        <h2 id="nyxr5-timeline-title">Four steps, one core.</h2>
+        <h2 id="nyxr5-timeline-title">Five steps, one core.</h2>
         <ol>
           {timeline.map(([title, text], i) => (
             <li key={title} data-reveal>
@@ -190,16 +210,16 @@ export default function Nyxr5() {
       </section>
 
       <section className="nyxr5-cta container" aria-labelledby="nyxr5-cta-title" data-reveal>
-        <h2 id="nyxr5-cta-title">Get NYXR 5.2.</h2>
+        <h2 id="nyxr5-cta-title">Get NYXR 5.3.</h2>
         <p>
           One click installs it, no admin rights needed. A short setup finds the AI you already have and tests your microphone and voice, then a starter quest shows you around. It installs over NYXR 5 previews, keeps your chats, projects and settings, and from now on updates only download what changed.
         </p>
         <div className="button-row">
           <Button href="/download/#nyxr5-preview" icon="download">
-            Download NYXR 5.2
+            Download NYXR 5.3
           </Button>
-          <Button href="/updates/#nyxr-5-2" secondary>
-            NYXR 5.2 release notes
+          <Button href="/updates/#nyxr-5-3" secondary>
+            NYXR 5.3 release notes
           </Button>
         </div>
       </section>
@@ -207,25 +227,25 @@ export default function Nyxr5() {
   );
 }
 
-/** The home page's banner for NYXR 5.2. */
+/** The home page's banner for NYXR 5.3. */
 export function Nyxr5Intro() {
   return (
     <section className="nyxr5-intro container" aria-labelledby="nyxr5-intro-title">
-      <a href="/nyxr-5-2/" className="nyxr5-intro-card" data-reveal>
+      <a href="/nyxr-5-3/" className="nyxr5-intro-card" data-reveal>
         <div className="nyxr5-intro-copy">
-          <Eyebrow>INSIDE NYXR 5.2 / FROM 5.2</Eyebrow>
+          <Eyebrow>INSIDE NYXR 5.3 / WITH COBALT</Eyebrow>
           <h2 id="nyxr5-intro-title">
-            Introducing <span className="text-cyan">NYXR 5.2.</span>
+            Introducing <span className="text-cyan">NYXR 5.3.</span>
           </h2>
           <p>
-            It reads your textbook page and solves the questions, checks its own maths and code,
-            builds any kind of project, and shows its cursor whenever it uses your PC.
+            It works in Cobalt, a browser of its own, while you watch. It reads your textbook page and solves
+            the questions, checks its own maths and code, and builds any kind of project.
           </p>
           <span className="text-link">
             See what’s new <Icon size={16} />
           </span>
         </div>
-        <ul className="nyxr5-intro-points" aria-label="NYXR 5.2 highlights">
+        <ul className="nyxr5-intro-points" aria-label="NYXR 5.3 highlights">
           {highlights51.slice(0, 4).map((h) => (
             <li key={h.title}>
               <Icon name={h.icon} size={17} />

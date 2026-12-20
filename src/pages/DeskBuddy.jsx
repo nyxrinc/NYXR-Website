@@ -105,7 +105,7 @@ export default function DeskBuddy() {
           </p>
           <div className="button-row">
             <Button href="/download/#nyxr5-preview" icon="download">
-              Download NYXR 5.2
+              Download NYXR 5.3
             </Button>
             <Button href="#build" secondary>
               Build your own
@@ -230,7 +230,7 @@ export default function DeskBuddy() {
         </header>
         <div className="button-row">
           <Button href="/download/#nyxr5-preview" icon="download">
-            Download NYXR 5.2
+            Download NYXR 5.3
           </Button>
           <Button href="/updates/#nyxr-5-2" secondary>
             Release notes

@@ -99,7 +99,7 @@ export default function Navigation({ page }) {
                     DeskBuddy<b className="nav-new">NEW</b>
                   </>
                 ) : id === 'nyxr5' ? (
-                  'NYXR 5.2'
+                  'NYXR 5.3'
                 ) : id === 'coding'
                   ? 'Coding'
                   : id === 'providers'

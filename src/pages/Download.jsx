@@ -5,7 +5,7 @@ import { betaRelease as release, betaSize } from '../data/release';
 import { CompanionDownload } from '../components/PhoneCompanion';
 import { ExhibitionDownload } from '../components/ExhibitionRelease';
 import { DownloadSourceNote } from '../components/SourceUpdates';
-import { nyxr5Release as preview, nyxr5Size } from '../data/nyxr5';
+import { cobaltSite, nyxr5Release as preview, nyxr5Size } from '../data/nyxr5';
 
 function useCopy(text) {
   const [status, setStatus] = useState('');
@@ -37,11 +37,11 @@ function Nyxr5Download() {
       <div className="nyxr5-download-copy">
         <span className="nyxr5-tag">WINDOWS · {preview.version.toUpperCase()}</span>
         <h2 id="nyxr5-download-title">
-          NYXR <span className="text-cyan">5.2</span>
+          NYXR <span className="text-cyan">5.3</span>
         </h2>
         <p>
-          Officially Frontier: NYXR DeskBuddy, a Wi-Fi speaker with a mic that you talk to with F8, plus
-          one-click connect for Claude Code, Codex and Antigravity, on top of everything NYXR already does. One
+          With Cobalt: our new browser, which NYXR can work in for you. Get it from NYXR’s Settings or from{' '}
+          <a href={cobaltSite}>Cobalt’s own website</a>, on top of everything NYXR already does. One
           click installs it, no admin rights needed; then a short setup picks your AI and tests your
           microphone and voice. <a href="/deskbuddy/">Meet DeskBuddy</a>.
         </p>
@@ -65,7 +65,7 @@ function Nyxr5Download() {
           icon="download"
           data-testid="nyxr5-download"
         >
-          Download NYXR 5.2
+          Download NYXR 5.3
         </Button>
         <div className="release-resource-links">
           <a href={preview.source.url} download={preview.source.filename}>
@@ -151,7 +151,7 @@ export default function Download() {
       <div className="download-copy" data-reveal>
         <Eyebrow>NYXR / DOWNLOAD</Eyebrow>
         <span className="release-status">
-          <i /> NYXR 5.2 AVAILABLE · OFFICIALLY FRONTIER
+          <i /> NYXR 5.3 AVAILABLE · WITH COBALT
         </span>
         <h1>
           Your core.
@@ -163,7 +163,7 @@ export default function Download() {
           NYXR do it for you, with the AI you already have or a free one.
         </p>
         <nav className="download-jump-links" aria-label="Downloads">
-          <a href="#nyxr5-preview">NYXR 5.2 for Windows</a>
+          <a href="#nyxr5-preview">NYXR 5.3 for Windows</a>
           <a href="#first-minutes">Your first minutes</a>
           <a href="#exhibition-test">Exhibition Test</a>
           <a href="#nyxr-4">Previous version</a>

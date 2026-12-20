@@ -1,21 +1,21 @@
 {
-  "version": "5.2.9",
-  "tag": "v5.2.9",
+  "version": "5.3.0",
+  "tag": "v5.3.0",
   "channel": "release",
-  "date": "2026-12-03",
+  "date": "2026-12-20",
   "available": true,
   "signed": false,
   "platform": "Windows 10/11 x64",
   "installer": {
-    "filename": "NYXR-5-Setup-5.2.9-x64.exe",
-    "bytes": 635659566,
-    "sha256": "f4c9a6418ee6271fa490ff1d0a2d903d137882b34c840a71c9db43d2e8ae26e6",
-    "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.2.9/NYXR-5-Setup-5.2.9-x64.exe"
+    "filename": "NYXR-5-Setup-5.3.0-x64.exe",
+    "bytes": 636158072,
+    "sha256": "9ab2c54d3719d7e52d81b30cd9c35fae488a102dc3c70e074c54c4387db8731d",
+    "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.3.0/NYXR-5-Setup-5.3.0-x64.exe"
   },
   "source": {
-    "filename": "NYXR-5-source-5.2.9.zip",
-    "bytes": 25490097,
-    "sha256": "5b67a98edbfebfcf696612ad28ab3d29a6847d0a0511902be33475074a917fd3",
-    "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.2.9/NYXR-5-source-5.2.9.zip"
+    "filename": "NYXR-5-source-5.3.0.zip",
+    "bytes": 25544218,
+    "sha256": "283f9ea231b0989f9cf9ca0dc02fa4799edc9a335506b4f4d48338d165a21525",
+    "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.3.0/NYXR-5-source-5.3.0.zip"
   }
 }

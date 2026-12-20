@@ -2,8 +2,8 @@
 export const pages = [
   {id:'deskbuddy',path:'/deskbuddy/',label:'NYXR DeskBuddy',group:'Discover',
    description:'New in NYXR 5.2: a Wi-Fi speaker with a microphone, built on an ESP32. Hold F8 on your PC and talk; NYXR does it and DeskBuddy answers. One-click setup, finds your PC by itself, measured on the real board.'},
-  {id:'nyxr5',path:'/nyxr-5-2/',label:'Introducing NYXR 5.2',group:'Discover',
-   description:'NYXR 5.2, Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, and homework from your real textbook page, answers that check themselves and a cursor you can see. Measured, with honest numbers.'},
+  {id:'nyxr5',path:'/nyxr-5-3/',label:'Introducing NYXR 5.3',group:'Discover',
+   description:'NYXR 5.3, With Cobalt: a browser of its own that NYXR can work in for you, NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, and homework from your real textbook page, answers that check themselves and a cursor you can see. Measured, with honest numbers.'},
   {id:'blog',path:'/blog/',label:'Blog',group:'Discover',
    description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. Starting with NYXR 5.2 and DeskBuddy.'},
   {id:'games',path:'/games/',label:'Game Studio',group:'Workspace',
@@ -30,7 +30,7 @@ export const pages = [
     label: 'Release notes',
     group: 'Release',
     description:
-      'NYXR 5.2 and every earlier release: what changed, exact download versions and honest test results.',
+      'NYXR 5.3 and every earlier release: what changed, exact download versions and honest test results.',
   },
   {
     id: 'students',
@@ -53,7 +53,7 @@ export const pages = [
     label: 'Home',
     group: 'Discover',
     description:
-      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.2 is here: Officially Frontier, with NYXR DeskBuddy.',
+      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.3 is here, with Cobalt: a browser NYXR can work in for you.',
   },
   {
     id: 'features',
@@ -61,7 +61,7 @@ export const pages = [
     label: 'Features',
     group: 'Discover',
     description:
-      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.2, each honestly labelled: available, new, next or planned.',
+      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.3, each honestly labelled: available, new, next or planned.',
   },
   {
     id: 'chat',
@@ -83,7 +83,7 @@ export const pages = [
     path: '/computer-use/',
     label: 'Computer use',
     group: 'Workspace',
-    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.2 you always see its cursor and a Stop button while it works.',
+    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.3 you always see its cursor and a Stop button while it works.',
   },
   {
     id: 'voice',
@@ -173,7 +173,7 @@ export const pages = [
     label: 'Download',
     group: 'Release',
     description:
-      'Download NYXR 5.2 for Windows: one-click install and a guided setup for your AI and voice, plus the NYXR DeskBuddy firmware. Also the previous NYXR 4. Checksums and requirements.',
+      'Download NYXR 5.3 for Windows: one-click install and a guided setup for your AI and voice, plus the NYXR DeskBuddy firmware. Also the previous NYXR 4. Checksums and requirements.',
   },
   {
     id: 'documentation',

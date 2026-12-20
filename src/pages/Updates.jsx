@@ -12,7 +12,17 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-3">
+      <article className="update-entry latest-source-entry" id="nyxr-5-3-1">
+        <header><span className="release-channel">NYXR 5.3 / 5.3.1 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
+        <h2>Orders that order. Games that stay your game.</h2>
+        <p>Ask for “a large pizza with extra cheese” with the shop open in Cobalt, and NYXR now fills in that page. Before, it could
+          answer as if you wanted a recipe. It gets more steps for long forms, never presses the final button twice, and says so
+          plainly if it runs out of steps.</p>
+        <p>“Make the player faster” and <strong>Fix it</strong> now edit the game you have. Before, NYXR could hand you a different one.
+          It also starts every new or changed game in a hidden window first and repairs a crash it finds. From NYXR 5.2.1 this is a
+          small <strong>Update now</strong> in Settings → Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-3">
         <header><span className="release-channel">NYXR 5.3 / 5.3.0 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
         <h2>NYXR has a browser of its own.</h2>
         <p><a href="/cobalt/">Cobalt</a> is our new Chromium browser for Windows, with tabs down the side, six moving themes, a built-in

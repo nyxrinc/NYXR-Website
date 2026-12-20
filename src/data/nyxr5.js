@@ -3,7 +3,7 @@
 import release from './nyxr5-release.json';
 
 export const nyxr5Release = release;
-export const cobaltSite = 'https://cobalt-browser.vercel.app/';
+export { cobaltSite } from './cobalt';
 export const nyxr5Size = `${Math.round(release.installer.bytes / 1_000_000)} MB`;
 export const nyxr5 = {
   status: 'AVAILABLE NOW',

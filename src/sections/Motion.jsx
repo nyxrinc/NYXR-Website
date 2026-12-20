@@ -261,6 +261,9 @@ export function StatCounters() {
 }
 
 const SAYINGS = [
+  'Turn on Cobalt mode',
+  'Fill in this form for me',
+  'Play chess',
   'Build a coin collection game',
   'Explain this graph',
   'Make slides on the water cycle',

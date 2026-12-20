@@ -5,7 +5,8 @@ import { betaRelease as release, betaSize } from '../data/release';
 import { CompanionDownload } from '../components/PhoneCompanion';
 import { ExhibitionDownload } from '../components/ExhibitionRelease';
 import { DownloadSourceNote } from '../components/SourceUpdates';
-import { cobaltSite, nyxr5Release as preview, nyxr5Size } from '../data/nyxr5';
+import { cobalt, cobaltSite } from '../data/cobalt';
+import { nyxr5Release as preview, nyxr5Size } from '../data/nyxr5';
 
 function useCopy(text) {
   const [status, setStatus] = useState('');
@@ -98,6 +99,32 @@ function Nyxr5Download() {
   );
 }
 
+/** Cobalt: the browser NYXR 5.3 works in, downloadable here too. */
+function CobaltDownload() {
+  return (
+    <section className="nyxr5-download cobalt-download" id="cobalt" aria-labelledby="cobalt-download-title" data-reveal>
+      <div className="nyxr5-download-shot">
+        <img src="/cobalt/midnight-cobalt.webp" alt="Cobalt’s home page in the Midnight theme" width="1440" height="900" loading="lazy" />
+      </div>
+      <div className="nyxr5-download-copy">
+        <span className="nyxr5-tag">WINDOWS · {cobalt.version}</span>
+        <h2 id="cobalt-download-title">Cobalt</h2>
+        <p>
+          Our own free browser, and the one NYXR can work in. Tabs down the side, six moving themes and a
+          built-in shield. It works without NYXR too. <a href="/cobalt/">Meet Cobalt</a>.
+        </p>
+        <div className="button-row">
+          <Button href={cobalt.download} icon="download">Download Cobalt · {cobalt.size}</Button>
+          <Button href={cobaltSite} secondary>Cobalt’s website</Button>
+        </div>
+        <p className="release-beta-warning">
+          Windows 10 and 11, 64-bit. Not yet code-signed, so Windows SmartScreen may ask you to confirm.
+        </p>
+      </div>
+    </section>
+  );
+}
+
 /** NYXR 4 beta 6: still downloadable for anyone who needs the earlier app. */
 function PreviousVersion() {
   const [copyStatus, copyChecksum] = useCopy(release.installer.sha256);
@@ -173,6 +200,7 @@ export default function Download() {
         </a>
       </div>
       <Nyxr5Download />
+      <CobaltDownload />
       <div className="beta-setup" id="first-minutes" data-reveal>
         <article>
           <span>01 / INSTALL</span>

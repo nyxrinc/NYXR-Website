@@ -58,7 +58,7 @@ export function DeskBuddyHome() {
     <section className="deskbuddy-home container" aria-labelledby="deskbuddy-home-title">
       <a href="/deskbuddy/" className="deskbuddy-home-card" data-reveal>
         <div className="deskbuddy-home-copy">
-          <Eyebrow>NEW / NYXR 5.2 · OFFICIALLY FRONTIER</Eyebrow>
+          <Eyebrow>NYXR DESKBUDDY</Eyebrow>
           <h2 id="deskbuddy-home-title">
             NYXR, <span className="text-cyan">on your desk.</span>
           </h2>
@@ -90,9 +90,9 @@ export default function DeskBuddy() {
     <div className="nyxr5-page deskbuddy-page">
       <section className="nyxr5-hero deskbuddy-hero container" aria-labelledby="deskbuddy-title">
         <div className="nyxr5-hero-copy" data-reveal>
-          <Eyebrow>NYXR 5.2 / OFFICIALLY FRONTIER</Eyebrow>
+          <Eyebrow>NYXR / DESKBUDDY</Eyebrow>
           <span className="nyxr5-status">
-            <i /> New in NYXR 5.2 · Windows
+            <i /> Works with NYXR 5.3 · Windows
           </span>
           <h1 id="deskbuddy-title">
             Meet <span className="text-cyan">NYXR DeskBuddy.</span>

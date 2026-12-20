@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Cobalt logo</title>
+  <path fill="#2563EB" d="M128 20L212 68.5L193 90.5L128 53L72 85.3V170.7L128 203L193 165.5L212 187.5L128 236L44 187.5V68.5Z"/>
+  <path fill="#F59E0B" fill-rule="evenodd" d="M128 69L164 89.8V166.2L128 187L92 166.2V89.8ZM128 96L113 104.7V151.3L128 160L143 151.3V104.7Z"/>
+</svg>

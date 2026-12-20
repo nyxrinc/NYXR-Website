@@ -269,6 +269,7 @@ export function ComputerSection() {
         </SectionHeading>
         <div className="control-tags">
           <span>Windows-Use</span>
+          <a href="/cobalt/">Cobalt browser</a>
           <span>Chrome connector</span>
           <span>Local operations</span>
         </div>

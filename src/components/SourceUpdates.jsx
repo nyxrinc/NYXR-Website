@@ -7,7 +7,7 @@ export function SourceAvailability({ compact = false }) {
     <aside className={`source-availability ${compact ? 'is-compact' : ''}`}>
       <Icon name="timeline" size={19} />
       <div>
-        <strong>New in NYXR 5</strong>
+        <strong>All in NYXR 5.3</strong>
         <p>
           Everything here is in the NYXR 5 download and its matching source. Cards tagged NYXR 5 are new to NYXR 5; the rest came from NYXR 4 and carry over.
         </p>
@@ -118,7 +118,7 @@ export function HomeEvolution() {
           </a>
         ))}
         <span className="evolution-caption">
-          NYXR 5 · PREVIEW DOWNLOAD · <a href="/nyxr-5-3/">Introducing NYXR 5</a> ·{' '}
+          NYXR 5.3 · OUT NOW · <a href="/nyxr-5-3/">Introducing NYXR 5.3</a> ·{' '}
           <a href="/download/">Compare downloads</a>
         </span>
       </div>
@@ -137,7 +137,7 @@ export function DownloadSourceNote() {
         <Eyebrow>LATEST DEVELOPMENT / {sourceUpdate.date.toUpperCase()}</Eyebrow>
         <h2 id="download-source-title">Know what you’re installing.</h2>
         <p>
-          NYXR 5 is a new, lighter app around the same engine: a one-click installer and a first-run setup for your AI and voice, a starter quest, a living core on Home, Game Studio as an IDE, a hands-free bar for every app (F2), instant everyday commands, and six looks you can switch by just asking. Everything from NYXR 4 comes along: Music, pictures, Student, the Companion, Hinglish, Stop everything and signed-in Claude Code, Codex and Antigravity.
+          NYXR 5 is a new, lighter app around the same engine: a one-click installer and a first-run setup for your AI and voice, a starter quest, a living core on Home, Game Studio as an IDE, a hands-free bar for every app (F2), instant everyday commands, six looks you can switch by just asking, and Cobalt, a browser it can work in. Everything from NYXR 4 comes along: Music, pictures, Student, the Companion, Hinglish, Stop everything and signed-in Claude Code, Codex and Antigravity.
         </p>
         <p>
           Every NYXR 5 build is installed, opened and uninstalled on a clean data folder before it is listed here. Earlier downloads keep their original versions, checksums and limitations.

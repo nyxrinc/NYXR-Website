@@ -1,7 +1,6 @@
 import Core from '../components/Core';
 import Icon from '../components/Icon';
 import { Button, Eyebrow, Shot } from '../components/Primitives';
-import { cobaltSite } from '../data/nyxr5';
 export default function Hero({ openShot }) {
   return (
     <section className="hero" id="overview" aria-labelledby="hero-title">
@@ -9,8 +8,8 @@ export default function Hero({ openShot }) {
       <div className="hero-atmosphere" />
       <div className="hero-topline container">
         <span>THE HEART OF YOUR WINDOWS WORKSPACE.</span>
-        <a href="/nyxr-5-3/">
-          <i className="status-dot" /> NYXR 5.3 IS HERE · WITH COBALT →
+        <a href="/blog/#nyxr-5-3">
+          <i className="status-dot" /> NYXR 5.3 IS HERE · WE MADE A BROWSER →
         </a>
       </div>
       <div className="hero-copy">
@@ -33,7 +32,7 @@ export default function Hero({ openShot }) {
           <Button href="/download/">
             Download NYXR 5.3 <span className="sr-only">for Windows</span>
           </Button>
-          <Button href={cobaltSite} secondary>
+          <Button href="/cobalt/" secondary>
             Meet Cobalt
           </Button>
         </div>

@@ -29,7 +29,7 @@ export default function Nyxr5() {
             <Button href="/download/#nyxr5-preview" icon="download">
               Download NYXR 5.3
             </Button>
-            <Button href={cobaltSite} secondary>
+            <Button href="/cobalt/" secondary>
               Meet Cobalt
             </Button>
           </div>
@@ -57,12 +57,13 @@ export default function Nyxr5() {
           </p>
         </header>
         <figure data-reveal style={{ margin: '28px 0 0' }}>
-          <a href={cobaltSite}>
-            <img src="/screenshots/cobalt.webp" alt="Cobalt’s new tab page in the Midnight theme, with tabs in a sidebar and a search box over a night lake" width="1440" height="900" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 16 }} />
+          <a href="/cobalt/">
+            <img src="/cobalt/nyxr-finished.webp" alt="A pizza order form NYXR filled in inside Cobalt, with its checked steps and its answer in the NYXR panel" width="1440" height="900" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 16 }} />
           </a>
         </figure>
         <div className="button-row" style={{ marginTop: 28 }}>
-          <Button href={cobaltSite}>See Cobalt’s website</Button>
+          <Button href="/cobalt/">More about Cobalt</Button>
+          <Button href={cobaltSite} secondary>Cobalt’s own website</Button>
         </div>
       </section>
 

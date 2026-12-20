@@ -2,6 +2,65 @@
 
 export const posts = [
   {
+    id: 'nyxr-5-3',
+    date: '2026-12-20',
+    dateLabel: '20 December 2026',
+    tag: 'RELEASE · WITH COBALT',
+    title: 'NYXR 5.3, With Cobalt: we made a browser.',
+    summary:
+      'NYXR can now work in a browser of its own. It’s called Cobalt, it’s free, and you can use it without NYXR too. Here is why we made it, how the two work together, and the mistakes that testing caught.',
+    sections: [
+      {
+        heading: 'Why make a browser?',
+        body: [
+          'NYXR could already use Chrome, through an extension and by looking at the screen. It worked, but NYXR was always a guest there: it had to find the right window, the right profile and the right tab, and often it couldn’t tell whether a click had done anything.',
+          'In Cobalt it doesn’t have to guess. Cobalt tells NYXR which tabs are open, what’s on the page and which boxes can be filled in. After NYXR changes something, it can ask the page whether the change really happened.',
+        ],
+      },
+      {
+        heading: 'One pizza, start to finish',
+        body: [
+          'For the picture on the Cobalt page we opened a public test form and typed into Cobalt’s NYXR panel: “Fill in this pizza order for Sam: large, with bacon and extra cheese. Don’t submit it.”',
+          'NYXR read the page, typed the name, chose Large and ticked two boxes, looking at the page again after each one. Then it said what it had filled in, and that it hadn’t submitted the form. It took 22 seconds, and nobody touched the mouse.',
+        ],
+      },
+      {
+        heading: 'What testing caught',
+        list: [
+          ['It started a second chess game', 'NYXR won a whole game against the computer on Chess.com. We said “great game, great job”, and it heard “game” and started another. Now it understands that as praise and says thank you.'],
+          ['The panel spoke engine', 'While taking that pizza picture we saw Cobalt’s panel listing our engine’s own log lines between the real steps. Now it says “Thinking”, and then what it did.'],
+          ['Signing in to Google', 'Google refused to let people sign in inside Cobalt at first. That works now, in every profile.'],
+        ],
+      },
+      {
+        heading: 'Cobalt on its own',
+        body: [
+          'Cobalt is a normal browser first. Tabs sit down the side, so you can read their names. There are six themes that move, profiles for different parts of your life, four modes, and a shield that blocks 33 well-known ad and tracking networks.',
+          'It has its own website, at cobalt-browser.vercel.app.',
+        ],
+      },
+      {
+        heading: 'Small updates, again',
+        body: ['You don’t need to download NYXR again. We rehearsed the update on real copies of the older versions and compared every file afterwards: all identical.'],
+        table: {
+          caption: 'What each version downloads to become 5.3, measured 20 December 2026',
+          head: ['From', 'Download'],
+          rows: [
+            ['NYXR 5.2.9', '11.5 MB'],
+            ['NYXR 5.2.0', '69.0 MB, then 5.4 MB to finish'],
+            ['The full installer, for comparison', '636 MB'],
+          ],
+        },
+      },
+      {
+        heading: 'What it can’t do yet',
+        note: 'Cobalt is for Windows only, and it isn’t code-signed yet, so Windows may ask before it runs. Chrome extensions and passkeys don’t work in it. NYXR needs an AI to work on a page, so each step takes as long as that AI takes to think: a short form can take twenty seconds, or a few minutes. And when it works on a page, your AI provider sees what’s on it.',
+      },
+    ],
+    sources:
+      'Measured on a Windows 11 PC on 20 December 2026. The pizza run used the public form at httpbin.org, Cobalt 1.0.0 with an empty profile, and Claude Haiku. All 371 engine source files in the NYXR 5.3 build match our source.',
+  },
+  {
     id: 'nyxr-5-2',
     date: '2026-12-02',
     dateLabel: '2 December 2026',
@@ -80,6 +139,7 @@ export const posts = [
   },
   {
     id: 'checks-its-own-work',
+    notes: 'nyxr-5-1',
     date: '2026-11-24',
     dateLabel: '24 November 2026',
     tag: 'RELEASE',

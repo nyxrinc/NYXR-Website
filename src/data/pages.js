@@ -1,11 +1,13 @@
 // One route per product area; also used to emit static hosting entry points.
 export const pages = [
+  {id:'cobalt',path:'/cobalt/',label:'Cobalt browser',group:'Discover',
+   description:'Cobalt is our own free browser for Windows, and NYXR 5.3 can work in it: open pages, read them, click and fill in forms while you watch, with a Stop button. Tabs down the side, six moving themes and a built-in shield.'},
   {id:'deskbuddy',path:'/deskbuddy/',label:'NYXR DeskBuddy',group:'Discover',
-   description:'New in NYXR 5.2: a Wi-Fi speaker with a microphone, built on an ESP32. Hold F8 on your PC and talk; NYXR does it and DeskBuddy answers. One-click setup, finds your PC by itself, measured on the real board.'},
+   description:'A Wi-Fi speaker with a microphone, built on an ESP32. Hold F8 on your PC and talk; NYXR does it and DeskBuddy answers. One-click setup, finds your PC by itself, measured on the real board.'},
   {id:'nyxr5',path:'/nyxr-5-3/',label:'Introducing NYXR 5.3',group:'Discover',
    description:'NYXR 5.3, With Cobalt: a browser of its own that NYXR can work in for you, NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, and homework from your real textbook page, answers that check themselves and a cursor you can see. Measured, with honest numbers.'},
   {id:'blog',path:'/blog/',label:'Blog',group:'Discover',
-   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. Starting with NYXR 5.2 and DeskBuddy.'},
+   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. The latest: NYXR 5.3 and why we made a browser.'},
   {id:'games',path:'/games/',label:'Game Studio',group:'Workspace',
    description:'Describe a game and play it. In NYXR 5, Game Studio works like an IDE: open a project folder, chat on the left, your game on the right, every version saved.'},
   {
@@ -83,7 +85,7 @@ export const pages = [
     path: '/computer-use/',
     label: 'Computer use',
     group: 'Workspace',
-    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.3 you always see its cursor and a Stop button while it works.',
+    description: 'How NYXR plans computer tasks, acts with tools and verifies the outcome. In NYXR 5.3 it can work in Cobalt, our own browser, and you always see a Stop button.',
   },
   {
     id: 'voice',

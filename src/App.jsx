@@ -35,6 +35,7 @@ import Games from './pages/Games';
 import Blog from './pages/Blog';
 import Nyxr5, { Nyxr5Intro } from './pages/Nyxr5';
 import DeskBuddy, { DeskBuddyHome } from './pages/DeskBuddy';
+import Cobalt, { CobaltHome } from './pages/Cobalt';
 import SourceUpdates, { HomeEvolution } from './components/SourceUpdates';
 import LatestSetupGuide from './components/LatestSetupGuide';
 import {
@@ -106,7 +107,13 @@ const resourceCopy = {
           the tutorial. Skip a step or skip everything, and return from Home’s Tutorial &amp; setup
           checklist button whenever you want.
         </p>
-        <h3>Connect Chrome for browser tasks</h3>
+        <h3>Let NYXR work in Cobalt</h3>
+        <p>
+          Cobalt is our own browser, and the simplest way to let NYXR do things on the web. Open Settings → Cobalt mode → Get Cobalt,
+          then switch Cobalt mode on, or say “turn on Cobalt mode”. Ask from NYXR, or from the NYXR panel inside Cobalt. Press Stop
+          whenever you like. With Cobalt mode off, browser tasks go to Chrome. <a href="/cobalt/">More about Cobalt</a>.
+        </p>
+        <h3>Or connect Chrome for browser tasks</h3>
         <p>
           Open Chrome setup in the desktop app to install/connect the NYXR Chrome extension and its
           Native Messaging host on your computer. Browser tasks may read tab URLs, titles and page
@@ -165,7 +172,7 @@ const resourceCopy = {
           control, voice, projects, skills, macros and intelligent provider routing together.
         </p>
         <p>
-          <a href="/nyxr-5-3/">NYXR 5</a> is the current NYXR: a new, lighter app around the engine that powered every NYXR 4 beta.
+          <a href="/nyxr-5-3/">NYXR 5.3</a> is the current NYXR: a new, lighter app around the engine that powered every NYXR 4 beta. It comes with <a href="/cobalt/">Cobalt</a>, our own browser, and works with <a href="/deskbuddy/">DeskBuddy</a>, a speaker you can build.
         </p>
         <p>
           This website is a product showcase based on the existing NYXR source and real application
@@ -314,6 +321,7 @@ export default function App() {
             'games',
             'nyxr5',
             'deskbuddy',
+            'cobalt',
             'pricing',
             'not-found',
             'documentation',
@@ -374,7 +382,7 @@ export default function App() {
               .filter(
                 (p) =>
                   p.group === 'Intelligence' ||
-                  ['deskbuddy', 'nyxr5', 'blog', 'demo', 'in-motion', 'gallery', 'download', 'updates', 'pricing'].includes(p.id),
+                  ['cobalt', 'nyxr5', 'deskbuddy', 'blog', 'demo', 'in-motion', 'gallery', 'download', 'updates', 'pricing'].includes(p.id),
               )
               .map((p) => (
                 <a key={p.id} href={p.path}>
@@ -424,8 +432,9 @@ function PageContent({ page, openShot }) {
       return (
         <>
           <Hero openShot={openShot} />
-          <DeskBuddyHome />
+          <CobaltHome />
           <Nyxr5Intro />
+          <DeskBuddyHome />
           <SpeakStrip />
           <StatementReveal />
           <WordReveal />
@@ -468,6 +477,8 @@ function PageContent({ page, openShot }) {
       return <Games />;
     case 'nyxr5':
       return <Nyxr5 />;
+    case 'cobalt':
+      return <Cobalt />;
     case 'deskbuddy':
       return <DeskBuddy />;
     case 'blog':
@@ -525,8 +536,8 @@ function PageContent({ page, openShot }) {
 function PageDirectory({ current }) {
   const choices =
     current === 'overview'
-      ? ['deskbuddy', 'nyxr5', 'coding', 'voice', 'games', 'personalization']
-      : ['nyxr5', 'features', 'download'].filter((id) => id !== current);
+      ? ['cobalt', 'nyxr5', 'deskbuddy', 'coding', 'voice', 'games']
+      : ['cobalt', 'nyxr5', 'features', 'download'].filter((id) => id !== current).slice(0, 3);
   return (
     <section className="page-directory container" aria-labelledby="page-directory-title">
       <div className="page-directory-heading">

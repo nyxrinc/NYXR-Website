@@ -15,6 +15,10 @@ export const openJarvisCloudProviders = [
 
 // Items marked nyxr51 are part of NYXR 5.3; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
 export const recentCapabilities = [
+  {id:'nyxr53-cobalt',nyxr51:true,icon:'panel',title:'NYXR has a browser now.',
+   text:'Cobalt is our own free browser for Windows. With Cobalt mode on, NYXR opens tabs, reads pages, clicks, types and fills in forms there while you watch.',
+   detail:'It looks at the page again after each change, and a Stop button shows whenever it is working. Get it in Settings → Cobalt mode.',
+   href:'/cobalt/',link:'Meet Cobalt',pages:['computer','chat','intelligence','voice','macros','personalization','providers']},
   {id:'nyxr51-homework',nyxr51:true,icon:'nodes',title:'Homework from the real page.',
    text:'Name a textbook page and questions and NYXR finds the official PDF, opens the chapter that holds that printed page and solves the questions step by step.',
    detail:'Tested on NCERT Ganita Manjari, class 9, page 185: both questions solved from the official PDF in 71 seconds, 29 seconds when asked again.',

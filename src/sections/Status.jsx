@@ -9,6 +9,7 @@ export const STATUS = {
   available: { label: 'Available', note: 'In NYXR 5' },
   beta: { label: 'Beta', note: 'In the download, still being tested' },
   next: { label: 'Next', note: 'Built and tested; ships in the next update' },
+  new: { label: 'New in 5.3', note: 'New in NYXR 5.3' },
   preview: { label: 'New in 5', note: 'New in NYXR 5' },
   planned: { label: 'Planned', note: 'Not built yet' },
 };
@@ -34,6 +35,9 @@ const FEATURES = [
   ['Stop everything (Ctrl+Alt+Backspace) and Permissions', 'available'],
   ['Notes, memory manager and custom instructions', 'available'],
   ['Schedules and second opinions from another AI', 'available'],
+  ['Cobalt mode: NYXR works in its own browser, with a Stop button', 'new'],
+  ['Get Cobalt from Settings: downloaded, checked and installed', 'new'],
+  ['Play chess against the computer on Chess.com', 'new'],
   ['Game Studio as an IDE: project folder, chat beside your game', 'preview'],
   ['Hands-free bar: hold F8 in any app, type in it, Write for me', 'preview'],
   ['Home with a living core; Nemesis and cursor-reactive themes', 'preview'],
@@ -42,7 +46,8 @@ const FEATURES = [
   ['One-click installer, first-run setup for your AI and voice', 'preview'],
   ['Starter quest: six first things, ticked off as you do them', 'preview'],
   ['Change the theme by asking; Aurora and Blossom drift', 'preview'],
-  ['Code-signed installer and automatic updates', 'planned'],
+  ['Small signed updates inside the app', 'available'],
+  ['Code-signed installer', 'planned'],
   ['Extension marketplace and visual workflow builder', 'planned'],
   ['Paid plans and cloud storage', 'planned'],
 ];
@@ -86,6 +91,7 @@ const FIRST = [
   ['“Hello NYXR”', 'Say hi with F8 or type it, to check your AI and voice.'],
   ['“Build a coin collection game”', 'Game Studio writes it, plays it to check, then opens it full screen. NYXR 5 adds a project folder and a chat beside the game.'],
   ['Drop in a PDF', 'Open Student and ask for a quiz or slides from your own notes.'],
+  ['“Turn on Cobalt mode”', 'Get Cobalt in Settings first. Then ask for something on the web and watch NYXR do it.'],
   ['“Open Notepad”', 'A desktop action, done and verified, with every step shown.'],
   ['Settings → AI Providers', 'Pick the AI you already use. NYXR keeps it, and falls back only if it fails.'],
 ];

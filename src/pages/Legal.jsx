@@ -257,6 +257,12 @@ const policies = {
             or disable/remove the extension in Chrome. Skipping account, Chrome or voice setup does
             not prevent use with your own provider keys or a configured local model.
           </p>
+          <p>
+            Cobalt is our own optional browser for Windows. When Cobalt mode is on, NYXR and Cobalt talk directly on your computer
+            with a key that changes each time Cobalt starts. NYXR can read tab addresses, titles and the text of pages it works on,
+            and passes what a task needs to your selected AI provider. It does not read password boxes. Turn Cobalt mode off in
+            NYXR’s Settings to stop this.
+          </p>
         </>,
       ],
       [

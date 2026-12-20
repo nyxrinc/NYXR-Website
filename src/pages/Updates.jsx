@@ -15,7 +15,7 @@ export default function Updates() {
       <article className="update-entry latest-source-entry" id="nyxr-5-3">
         <header><span className="release-channel">NYXR 5.3 / 5.3.0 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
         <h2>NYXR has a browser of its own.</h2>
-        <p><a href="https://cobalt-browser.vercel.app/">Cobalt</a> is our new Chromium browser for Windows, with tabs down the side, six moving themes, a built-in
+        <p><a href="/cobalt/">Cobalt</a> is our new Chromium browser for Windows, with tabs down the side, six moving themes, a built-in
           shield and profiles. Get it in Settings → Cobalt mode → <strong>Get Cobalt</strong>: NYXR downloads it, checks its signature and
           installs it. With Cobalt mode on, NYXR opens tabs, reads pages, clicks, types and fills in forms there, and looks at the page
           again after each change. A Stop button shows whenever it is working.</p>
@@ -180,7 +180,7 @@ export default function Updates() {
         <header><span className="release-channel">NYXR 5.1 / 5.1.0 · WINDOWS</span><time dateTime="2026-11-24">24 NOVEMBER 2026</time></header>
         <h2>It reads your textbook, checks its own work, and shows you when it’s driving.</h2>
         <p>The biggest NYXR 5 update so far. It installs over every NYXR 5 preview and keeps your chats and settings.
-          <a href="/download/#nyxr5-preview"> Download NYXR 5.1</a> · <a href="/blog/#nyxr-5-1">the full write-up, with measurements</a>.</p>
+          <a href="/download/#nyxr5-preview"> Download NYXR 5.1</a> · <a href="/blog/#checks-its-own-work">the full write-up, with measurements</a>.</p>
         <ul><li><strong>Homework from the real page.</strong> Name a textbook page and questions (“Ganita Manjari, page 185,
           Q1 and Q2”) and NYXR finds the official PDF, picks the chapter that holds that printed page, and solves the
           questions step by step. Student’s homework help and My books use the same path.</li>
@@ -294,7 +294,7 @@ export default function Updates() {
         <div className="update-evidence"><strong>Measured</strong><p>With Home open and still, all NYXR 5 processes
           together used about 16 to 31 milliseconds of CPU over 30 seconds. Write for me was checked end to end:
           “this are a short test sentence” scored 5/10 and was written as “This is a short test sentence for NYXR.”</p></div>
-        <Button href="/nyxr-5-1/" secondary>Introducing NYXR 5</Button>
+        <Button href="/nyxr-5-3/" secondary>Introducing NYXR 5</Button>
       </article>
       <article className="update-entry" id="beta-6">
         <header><span className="release-channel">WINDOWS BETA 6 / UNSIGNED EARLY ACCESS</span><time dateTime="2026-11-15">15 NOVEMBER 2026</time></header>
@@ -558,7 +558,7 @@ export default function Updates() {
         <CandidateDetails platform="windows" />
         <CandidateDetails platform="android" />
         <div className="button-row">
-          <Button href="/download/#next-desktop" secondary>
+          <Button href="/download/#nyxr5-preview" secondary>
             Build & download status
           </Button>
           <a className="text-link" href="/phone/">

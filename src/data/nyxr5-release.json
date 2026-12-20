@@ -8,14 +8,14 @@
   "platform": "Windows 10/11 x64",
   "installer": {
     "filename": "NYXR-5-Setup-5.3.0-x64.exe",
-    "bytes": 636158072,
-    "sha256": "9ab2c54d3719d7e52d81b30cd9c35fae488a102dc3c70e074c54c4387db8731d",
+    "bytes": 636029242,
+    "sha256": "842000d2ac9449ac3da024c9f2f7b8c9cf4d7bd4359c2679914aa1db0f2530aa",
     "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.3.0/NYXR-5-Setup-5.3.0-x64.exe"
   },
   "source": {
     "filename": "NYXR-5-source-5.3.0.zip",
-    "bytes": 25544218,
-    "sha256": "283f9ea231b0989f9cf9ca0dc02fa4799edc9a335506b4f4d48338d165a21525",
+    "bytes": 25545156,
+    "sha256": "d65bdb89b5d9def2e0bc63ec467c5877c384a9a5ca62b4928ba50343d4a578b5",
     "url": "https://github.com/nyxrinc/NYXR-Website/releases/download/v5.3.0/NYXR-5-source-5.3.0.zip"
   }
 }

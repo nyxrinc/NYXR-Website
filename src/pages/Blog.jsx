@@ -77,7 +77,7 @@ export default function Blog() {
             <Button href="/download/#nyxr5-preview" icon="download">
               Download NYXR 5.3
             </Button>
-            <Button href="/updates/#nyxr-5-2" secondary>
+            <Button href={`/updates/#${post.notes || post.id}`} secondary>
               Release notes
             </Button>
           </div>

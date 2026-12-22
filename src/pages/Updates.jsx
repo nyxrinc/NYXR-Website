@@ -12,7 +12,22 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-3-1">
+      <article className="update-entry latest-source-entry" id="nyxr-5-3-2">
+        <header><span className="release-channel">NYXR 5.3 / 5.3.2 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-22">22 DECEMBER 2026</time></header>
+        <h2>NYXR looks at your website before you do.</h2>
+        <p>Ask Projects for a web page and NYXR now finds royalty-free photos on Wikimedia Commons, with their credits. Then it opens
+          the finished page out of sight, on a computer and a phone screen, looks for dead photos, text stuck to the edge and pictures
+          that don’t fit, and has the same AI fix them. This works with Antigravity, Claude Code and Codex.</p>
+        <p>Ask <strong>“what’s the mistake in what’s on my screen?”</strong> and NYXR looks at the window itself, pictures and charts
+          included, with free Antigravity too. It finds a file by what it’s about, even when the name doesn’t say so, and sorts a
+          folder for you; “put them back” undoes it. “Open Notepad and write…” now writes anything, and in Cobalt mode NYXR can
+          find a nearby business and draft it an email, which it never sends.</p>
+        <p>Also fixed: long websites and games from Claude Code no longer stop half way, “8:30 tomorrow” means 8:30, an allergy you’ve
+          told NYXR about counts when you ask for food, slides say why they have no pictures, and “Summarise this page” works in Cobalt
+          mode. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates. Otherwise{' '}
+          <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-3-1">
         <header><span className="release-channel">NYXR 5.3 / 5.3.1 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
         <h2>Orders that order. Games that stay your game.</h2>
         <p>Ask for “a large pizza with extra cheese” with the shop open in Cobalt, and NYXR now fills in that page. Before, it could

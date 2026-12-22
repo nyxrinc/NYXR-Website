@@ -12,7 +12,31 @@ export default function Updates() {
     <section className="updates-page container">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>The core keeps evolving.</h1>
-      <article className="update-entry latest-source-entry" id="nyxr-5-3-2">
+      <article className="update-entry latest-source-entry" id="nyxr-5-5">
+        <header><span className="release-channel">NYXR 5.5 / 5.5.0 · MADE REAL · WINDOWS</span><time dateTime="2026-12-23">23 DECEMBER 2026</time></header>
+        <h2>It builds the real thing, then uses it.</h2>
+        <p><strong>Real apps.</strong> Projects now builds what you ask for: websites, Android apps (.apk), Windows programs (.exe, often with an
+          installer), command-line tools and small servers. If the build fails, the error goes back to the same AI until it works. You get a
+          finished app card with an Open button. The first Android app needs Google’s free tools; NYXR shows their size and licence and waits
+          for your click.</p>
+        <p><strong>It tries them.</strong> NYXR opens the app or site out of sight and uses it, step by step: fills in the booking, checks the
+          total, filters the list, opens the phone menu. Every page is looked at on a computer and a phone. It finds dead links and buttons,
+          pages with errors, text that is hard to read, rows that don’t line up and wrong characters, and has them fixed.</p>
+        <p><strong>Pictures.</strong> Free photos with the photographer’s credit, or a picture made by your own Gemini when no photo fits. Made
+          pictures say so on the page. Google allows only a few a week; after that NYXR uses real photos.</p>
+        <p><strong>Publish.</strong> A new button in Projects puts your website online through your own Vercel account. NYXR opens the address
+          afterwards to see that everybody can. Publish again to update it, or take it offline.</p>
+        <p><strong>Watch it grow.</strong> The preview shows your website while it is still being written. You can work on several projects at once,
+          give each one rules, skills, tools (MCP) and commands, and turn on Double-check to have a second AI read the work.</p>
+        <p><strong>Which AI.</strong> When you don’t pick a model, NYXR uses Gemini 4 Hydrogen. If that reaches its limit, Claude Sonnet 5.6 takes
+          over by itself, then Codex, and in Projects the next one finishes the same files. NYXR tells you when it happens, and you can switch
+          Sonnet off in Settings, where you also see how much Gemini you have left. New to pick from: <strong>OpenCode</strong> with its free
+          models, and <strong>NVIDIA</strong> with your own key.</p>
+        <p>Also fixed: hidden browser windows NYXR used for checking could stay running in the background and fill your memory, and the crash check
+          for new games had silently stopped working with the newest Edge. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings →
+          Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>, and there is <a href="/blog/#nyxr-5-5">more on the blog</a>.</p>
+      </article>
+      <article className="update-entry" id="nyxr-5-3-2">
         <header><span className="release-channel">NYXR 5.3 / 5.3.2 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-22">22 DECEMBER 2026</time></header>
         <h2>NYXR looks at your website before you do.</h2>
         <p>Ask Projects for a web page and NYXR now finds royalty-free photos on Wikimedia Commons, with their credits. Then it opens
@@ -25,7 +49,7 @@ export default function Updates() {
         <p>Also fixed: long websites and games from Claude Code no longer stop half way, “8:30 tomorrow” means 8:30, an allergy you’ve
           told NYXR about counts when you ask for food, slides say why they have no pictures, and “Summarise this page” works in Cobalt
           mode. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates. Otherwise{' '}
-          <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-3-1">
         <header><span className="release-channel">NYXR 5.3 / 5.3.1 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
@@ -35,7 +59,7 @@ export default function Updates() {
           plainly if it runs out of steps.</p>
         <p>“Make the player faster” and <strong>Fix it</strong> now edit the game you have. Before, NYXR could hand you a different one.
           It also starts every new or changed game in a hidden window first and repairs a crash it finds. From NYXR 5.2.1 this is a
-          small <strong>Update now</strong> in Settings → Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          small <strong>Update now</strong> in Settings → Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-3">
         <header><span className="release-channel">NYXR 5.3 / 5.3.0 · WITH COBALT · WINDOWS</span><time dateTime="2026-12-20">20 DECEMBER 2026</time></header>
@@ -46,7 +70,7 @@ export default function Updates() {
           again after each change. A Stop button shows whenever it is working.</p>
         <p>NYXR can also play a whole chess game against the computer on Chess.com. Against a person it won’t pick your moves. And
           “great job” after a game now gets a thank-you, not another game. From NYXR 5.2.1 this is a small <strong>Update now</strong>{' '}
-          in Settings → Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          in Settings → Updates. Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-9">
         <header><span className="release-channel">NYXR 5.2 / 5.2.9 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
@@ -57,7 +81,7 @@ export default function Updates() {
         <p>“Pause it”, “mute”, “go back” and “scroll down” take a second or two with no AI and are checked on screen. After NYXR
           clicks, your mouse pointer goes back where it was, and the Stop pill no longer jumps away as you reach for it. From NYXR
           5.2.1 this is a small <strong>Update now</strong> in Settings → Updates. Otherwise{' '}
-          <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-8">
         <header><span className="release-channel">NYXR 5.2 / 5.2.8 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
@@ -68,7 +92,7 @@ export default function Updates() {
         <p>Asking about your screen with Ctrl+Alt+A now works with Claude Code (Haiku, Sonnet, Opus) and Codex (GPT Luna): both
           get the picture with your question. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
           if 5.2.7 kept coming back after a restart, close Chrome once first. Otherwise{' '}
-          <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-7">
         <header><span className="release-channel">NYXR 5.2 / 5.2.7 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
@@ -78,7 +102,7 @@ export default function Updates() {
           set up or Problem, with what turns it on and a button to add it right there. A pasted key is tested before it’s saved.</p>
         <p>The check-up tests every saved key at once, in a second or two, without charging anything, and says exactly what’s
           wrong: a refused key, used-up credit, no internet, or no microphone. From NYXR 5.2.1 this is a small{' '}
-          <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-6">
         <header><span className="release-channel">NYXR 5.2 / 5.2.6 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-03">3 DECEMBER 2026</time></header>
@@ -90,7 +114,7 @@ export default function Updates() {
           really failed: no key, a refused key, a used-up limit, or no internet.</p>
         <p>“Open Notepad and type …” now puts the whole text in at once and reads it back, so names come out exactly as said.
           And there’s a new <strong>Cobalt</strong> theme: deep cobalt-blue glass with gold highlights. From NYXR 5.2.1 this is a
-          small <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          small <strong>Update now</strong> in Settings → Updates; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-5">
         <header><span className="release-channel">NYXR 5.2 / 5.2.5 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -100,7 +124,7 @@ export default function Updates() {
           Manager’s scan does, and <strong>Reset USB</strong> restarts your PC’s USB hubs without a reboot. Windows asks for
           permission first both times. NYXR also says when the board’s USB chip has no driver or a cable only charges.</p>
         <p>From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates; otherwise{' '}
-          <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-4">
         <header><span className="release-channel">NYXR 5.2 / 5.2.4 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -112,7 +136,7 @@ export default function Updates() {
           hotspot off, the wrong name, 5 GHz, or the firewall.</p>
         <p>With Exclusive voice routing on, NYXR no longer goes quiet when DeskBuddy isn’t connected. It uses your PC’s mic
           and speakers until DeskBuddy is back. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
-          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-3">
         <header><span className="release-channel">NYXR 5.2 / 5.2.3 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -121,7 +145,7 @@ export default function Updates() {
           On another PC, paste it under “DeskBuddy set up on another PC?” and DeskBuddy finds that PC by itself on a Wi-Fi it
           knows. It works with the firmware already on your board. If that Wi-Fi isn’t nearby, the new PC can run a Mobile Hotspot
           with the same name and password. From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates;
-          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-2">
         <header><span className="release-channel">NYXR 5.2 / 5.2.2 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -132,7 +156,7 @@ export default function Updates() {
           It needs DeskBuddy firmware 1.4, installed once over USB from the PC it already works with.</p>
         <p>NYXR also keeps listening for DeskBuddy after Windows reports a missed network reply. From NYXR 5.2.1 this is an
           <strong>Update now</strong> in Settings → Updates that downloads only the changed pieces. From 5.2.0 it arrives inside the app too.
-          Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          Otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2-1">
         <header><span className="release-channel">NYXR 5.2 / 5.2.1 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -142,7 +166,7 @@ export default function Updates() {
         <p>Updates now download only the pieces that changed. NYXR’s engine programs share almost all their bytes, so a
           typical engine fix drops from about 300 MB to around 10 MB, and every piece is checked against NYXR’s signed list.
           Settings → Updates → <strong>Update now</strong> downloads, checks and restarts by itself. From 5.2.0 this update
-          arrives inside the app as a one-time ~70 MB download; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          arrives inside the app as a one-time ~70 MB download; otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <article className="update-entry" id="nyxr-5-2">
         <header><span className="release-channel">NYXR 5.2 / 5.2.0 · OFFICIALLY FRONTIER · WINDOWS</span><time dateTime="2026-12-02">2 DECEMBER 2026</time></header>
@@ -154,7 +178,7 @@ export default function Updates() {
           it talks only to NYXR, with a pairing token.</p>
         <p>Also new: Settings → AI finds Claude Code, Codex and Antigravity on your PC and connects each with one click,
           through its own sign-in. And NYXR now knows it is 5.2. If you already have NYXR 5, this arrives as a small update;
-          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.3</a>.</p>
+          otherwise <a href="/download/#nyxr5-preview">download NYXR 5.5</a>.</p>
       </article>
       <details className="earlier-releases">
         <summary>Earlier releases</summary>
@@ -319,7 +343,7 @@ export default function Updates() {
         <div className="update-evidence"><strong>Measured</strong><p>With Home open and still, all NYXR 5 processes
           together used about 16 to 31 milliseconds of CPU over 30 seconds. Write for me was checked end to end:
           “this are a short test sentence” scored 5/10 and was written as “This is a short test sentence for NYXR.”</p></div>
-        <Button href="/nyxr-5-3/" secondary>Introducing NYXR 5</Button>
+        <Button href="/nyxr-5-5/" secondary>Introducing NYXR 5</Button>
       </article>
       <article className="update-entry" id="beta-6">
         <header><span className="release-channel">WINDOWS BETA 6 / UNSIGNED EARLY ACCESS</span><time dateTime="2026-11-15">15 NOVEMBER 2026</time></header>

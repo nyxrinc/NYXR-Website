@@ -92,7 +92,7 @@ export default function DeskBuddy() {
         <div className="nyxr5-hero-copy" data-reveal>
           <Eyebrow>NYXR / DESKBUDDY</Eyebrow>
           <span className="nyxr5-status">
-            <i /> Works with NYXR 5.3 · Windows
+            <i /> Works with NYXR 5.5 · Windows
           </span>
           <h1 id="deskbuddy-title">
             Meet <span className="text-cyan">NYXR DeskBuddy.</span>
@@ -105,7 +105,7 @@ export default function DeskBuddy() {
           </p>
           <div className="button-row">
             <Button href="/download/#nyxr5-preview" icon="download">
-              Download NYXR 5.3
+              Download NYXR 5.5
             </Button>
             <Button href="#build" secondary>
               Build your own
@@ -230,7 +230,7 @@ export default function DeskBuddy() {
         </header>
         <div className="button-row">
           <Button href="/download/#nyxr5-preview" icon="download">
-            Download NYXR 5.3
+            Download NYXR 5.5
           </Button>
           <Button href="/updates/#nyxr-5-2" secondary>
             Release notes

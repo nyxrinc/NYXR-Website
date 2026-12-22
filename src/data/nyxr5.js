@@ -1,5 +1,5 @@
 // NYXR 5: what is built today, compared honestly with the first NYXR 4 build.
-// NYXR 5.3 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
+// NYXR 5.5 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
 import release from './nyxr5-release.json';
 
 export const nyxr5Release = release;
@@ -8,8 +8,8 @@ export const nyxr5Size = `${Math.round(release.installer.bytes / 1_000_000)} MB`
 export const nyxr5 = {
   status: 'AVAILABLE NOW',
   statusNote:
-    'NYXR 5.3 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
-  date: '20 December 2026',
+    'NYXR 5.5 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
+  date: '23 December 2026',
 };
 
 // The first NYXR 4 build (an early single-file alpha, labelled "OS v3.5" inside) vs NYXR 5 today.
@@ -27,7 +27,7 @@ export const comparison = [
   ['Voice', 'None.',
     'A hands-free bar: hold F8 in any app to talk, or type in it. Write for me types into any textbox you click, grammar-checked. Wake phrase and spoken replies.'],
   ['Making things', 'None.',
-    'Game Studio as an IDE, coding for any project type, realistic pictures, mind maps, songs from real music AIs and a Slides maker.'],
+    'Real websites, Android apps and Windows programs that NYXR builds, tries out and repairs, one-button publishing, Game Studio as an IDE, realistic pictures, mind maps, songs from real music AIs and a Slides maker.'],
   ['Learning', 'None.', 'Student: homework solved from your actual textbook page, maths shown properly, a tutor for your PDFs, flashcards and a study plan.'],
   ['Interface', 'A HUD dashboard with a radar core, system gauges and a command terminal.',
     'Home with a living NYXR core, three themes with a core each (Midnight, Nexus Pro, Nemesis), and a layout that works down to phone width.'],
@@ -37,7 +37,47 @@ export const comparison = [
   ['Memory', 'A session file with the last few messages.', 'Memory, notes and custom instructions you can read and change.'],
 ];
 
-// Inside NYXR 5.3, each one something you can do today.
+// New in NYXR 5.5.
+export const highlights55 = [
+  {
+    icon: 'code',
+    title: 'Real apps, not just code.',
+    text: 'Ask for a phone app and you get an .apk. Ask for a Windows program and you get an .exe, often with an installer. Websites, command-line tools and small servers work too.',
+    detail: 'NYXR runs the real build, sends every error back to the same AI, and shows you a finished app card with an Open button.',
+  },
+  {
+    icon: 'cursor',
+    title: 'It uses what it made.',
+    text: 'NYXR opens your app or site out of sight and uses it: books the table, filters the list, adds the sum, opens the menu on a phone. What fails goes back to be fixed.',
+    detail: 'Every page is opened on a computer and a phone screen. NYXR looks for dead links and buttons, text that is hard to read, rows that don’t line up and pictures that don’t fit.',
+  },
+  {
+    icon: 'spark',
+    title: 'Pictures that belong there.',
+    text: 'NYXR finds free photos and credits the photographer. When no photo shows what your page is about, your own Gemini makes one, and the page says so.',
+    detail: 'Google allows a few made pictures a week; then NYXR uses real photos. Ask for real photos only and it never makes any.',
+  },
+  {
+    icon: 'route',
+    title: 'Publish.',
+    text: 'One button puts your website online at an address of its own, through your own free Vercel account. Our test site was up in 14 seconds.',
+    detail: 'It only happens when you press it. Publish again to update, or take it offline.',
+  },
+  {
+    icon: 'nodes',
+    title: 'The work doesn’t stop.',
+    text: 'Gemini 4 Hydrogen does the work. If it reaches its limit, Claude Sonnet 5.6 finishes the same files, then Codex. NYXR tells you when that happens.',
+    detail: 'You can switch Sonnet off in Settings. Your own pick always comes first.',
+  },
+  {
+    icon: 'sliders',
+    title: 'Your rules.',
+    text: 'Give a project rules, skills, tools (MCP) and your own commands to run when it starts or finishes. Turn on Double-check and a second AI reads the work with fresh eyes.',
+    detail: 'Work on several projects at once, and watch a website appear while it is still being written.',
+  },
+];
+
+// Inside NYXR 5.5, each one something you can do today.
 export const highlights51 = [
   {
     icon: 'nodes',
@@ -201,4 +241,5 @@ export const timeline = [
   ['NYXR 5', 'A new, lighter app around the same engine: a living core, Game Studio IDE, the hands-free bar, instant commands and a one-click installer with guided setup.'],
   ['NYXR 5.2', 'Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, homework from the real textbook page, answers that check themselves, typeset maths, any project type, Mission Control, a visible cursor when NYXR drives, and small signed updates.'],
   ['NYXR 5.3', 'With Cobalt: a browser of its own that NYXR can open, read and fill in for you, with every change checked and a Stop button in reach.'],
+  ['NYXR 5.5', 'Made Real: Projects builds real websites, phone apps and Windows programs, tries them like a visitor, fixes what breaks and puts your site online.'],
 ];

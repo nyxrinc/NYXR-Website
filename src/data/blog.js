@@ -2,6 +2,93 @@
 
 export const posts = [
   {
+    id: 'nyxr-5-5',
+    date: '2026-12-23',
+    dateLabel: '23 December 2026',
+    tag: 'RELEASE · MADE REAL',
+    title: 'NYXR 5.5, Made Real: it builds the thing, then uses it.',
+    summary:
+      'An AI can write a thousand lines in a minute, and the button still does nothing. NYXR 5.5 builds what you ask for, opens it, uses it like a person would and fixes what breaks. Then it can put your site online. Here is how, what we measured, and what it still can’t do.',
+    sections: [
+      {
+        heading: 'The code was never the hard part',
+        body: [
+          'We gave NYXR and other tools the same job many times this month. The code nearly always looked right. The trouble started when somebody opened it: a page with dead photos, a timetable with the wrong weekday, a Windows app that opened and never showed its result.',
+          'So 5.5 is less about writing and more about everything after it. NYXR builds the project for real, opens the result out of sight, and tries it.',
+        ],
+      },
+      {
+        heading: 'It uses what it made',
+        body: [
+          'With every app or site, the AI also writes down how it should be used: open the booking page, pick a date three days from now, choose four people, see the total, press Book. NYXR then does exactly that, in a real browser or on the real Windows program, and sends pictures and failures back to the same AI.',
+          'It also opens every page on a computer and a phone, presses the buttons, and looks for things people notice first: text you can hardly read, rows that don’t line up, a photo that never loads, a link that goes nowhere.',
+        ],
+        table: {
+          caption: 'The same AI and the same request for a Windows app, scored on our own 100-point list, December 2026',
+          head: ['GPT-6 Luna, medium effort', 'Score'],
+          rows: [
+            ['In NYXR, before this work', '30.7'],
+            ['In NYXR, after it', '76.5'],
+          ],
+        },
+        note: 'This was a rematch: we improved NYXR after seeing it fail, then ran the same request again, once each. It shows that trying the app out helps. It doesn’t show that NYXR is best at everything, and in both runs some totals were still wrong.',
+      },
+      {
+        heading: 'Pictures, without the dead links',
+        body: [
+          'AIs type photo addresses from memory, and many of those photos no longer exist. NYXR doesn’t let them. It searches free photo collections itself, saves the photo and writes the photographer’s name on the page.',
+          'Some things have no free photo: the one tent in the one valley you just made up. For those, NYXR asks your own Gemini to make the picture. Google allows only a few of those a week (we ran into that limit tonight), so when none can be made NYXR looks for a real photo of the same kind of thing. The page says it was made with AI. If you want real photos only, say so and it makes none.',
+        ],
+      },
+      {
+        heading: 'What we measured tonight',
+        table: {
+          caption: 'One Windows 11 PC with 8 GB of memory, 23 December 2026',
+          head: ['', 'Result'],
+          rows: [
+            ['Camp website from one sentence: 3 pages, 10 pictures (Gemini 4 Hydrogen)', '9 min 31 s, checks and repairs included'],
+            ['Pottery shop: 4 pages, basket, checkout, class booking (nothing picked, so Gemini 4 Hydrogen)', '21 min; about 7 of them waiting for an overloaded photo site, which NYXR now cuts short'],
+            ['Climbing gym website: 4 pages, timetable, booking (Claude Sonnet 5.6)', '17 min, checks and repairs included'],
+            ['App for sharing trip money (Gemini 4 Hydrogen)', '5 min 19 s'],
+            ['Pictures on the camp website before tonight’s fixes', '3 of 10'],
+            ['Pictures after them', '10 of 10'],
+            ['Making 4 pictures with Gemini', '31 s'],
+            ['From pressing Publish to a public address', '14 s'],
+            ['How much of our weekly Gemini limit the camp website used', 'about 1%'],
+          ],
+        },
+      },
+      {
+        heading: 'Online with one button',
+        body: [
+          'Publish puts your website online through your own free Vercel account. NYXR uploads only the website’s files, opens the new address the way a stranger would, and tells you if Vercel is keeping it private. It never publishes by itself, and it never writes over another project of yours.',
+        ],
+      },
+      {
+        heading: 'When an AI runs out',
+        body: [
+          'Everybody’s plan has a limit, and it always ends in the middle of something. NYXR now starts with Gemini 4 Hydrogen, goes on with Claude Sonnet 5.6 and then Codex, and in Projects the next one reads the files and finishes the job. You see a short line when that happens. If you’d rather keep your Claude plan for yourself, switch it off in Settings.',
+          'You can also pick OpenCode’s free models or use your own NVIDIA key. NYXR never switches to those by itself, because some free models keep what you type.',
+        ],
+      },
+      {
+        heading: 'What testing caught',
+        list: [
+          ['A busy server looked like “no photos”', 'The free photo library was overloaded one night, and NYXR took “ask me later” for “I have none”. A whole site came out with three photos. Now it keeps asking, several times, while the page is being written.'],
+          ['Mossy rocks for a climbing gym', 'We searched for “bouldering” and preferred beautiful photos too strongly, so a stream full of boulders won. Now what fits the words comes first, and the AI chooses from two different searches.'],
+          ['Browsers that never closed', 'The newest Edge starts a second copy of itself, and NYXR only closed the first. We found 43 hidden ones using more than 5 GB. Now everything NYXR opens closes with it.'],
+          ['The date was yesterday’s', 'A timetable said “Monday 23 December”. It was a Wednesday. NYXR now tells the AI what day it is, and dates come from the visitor’s own clock.'],
+        ],
+      },
+      {
+        heading: 'What it can’t do yet',
+        note: 'iPhone apps need a Mac, so NYXR doesn’t make them. It only finds what it tries: if the AI forgets to describe a feature, nobody presses that button for you. A site without a server can’t send email or take payments, and NYXR will tell you so. Publishing, and some kinds of project, need free tools such as Node.js; NYXR tells you which. NYXR isn’t code-signed yet, so Windows may ask before it runs. And a big project takes minutes, not seconds.',
+      },
+    ],
+    sources:
+      'Measured on a Windows 11 PC on 23 December 2026, with the NYXR 5.5 source, a Google AI plan through Antigravity and a Claude plan through Claude Code. Each website was built once; your times depend on the AI, the request and your internet. The two scores are from our own test of 22 December 2026, one run each.',
+  },
+  {
     id: 'nyxr-5-3',
     date: '2026-12-20',
     dateLabel: '20 December 2026',

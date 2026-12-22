@@ -9,7 +9,7 @@ export const STATUS = {
   available: { label: 'Available', note: 'In NYXR 5' },
   beta: { label: 'Beta', note: 'In the download, still being tested' },
   next: { label: 'Next', note: 'Built and tested; ships in the next update' },
-  new: { label: 'New in 5.3', note: 'New in NYXR 5.3' },
+  new: { label: 'New in 5.5', note: 'New in NYXR 5.5' },
   preview: { label: 'New in 5', note: 'New in NYXR 5' },
   planned: { label: 'Planned', note: 'Not built yet' },
 };

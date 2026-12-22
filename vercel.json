@@ -9,62 +9,82 @@
   "redirects": [
     {
       "source": "/nyxr-5",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.1",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.1/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5-1",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5-1/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.2",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.2/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5-2",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5-2/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.3",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     },
     {
       "source": "/nyxr-5.3/",
-      "destination": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
+      "permanent": true
+    },
+    {
+      "source": "/nyxr-5-3",
+      "destination": "/nyxr-5-5/",
+      "permanent": true
+    },
+    {
+      "source": "/nyxr-5-3/",
+      "destination": "/nyxr-5-5/",
+      "permanent": true
+    },
+    {
+      "source": "/nyxr-5.5",
+      "destination": "/nyxr-5-5/",
+      "permanent": true
+    },
+    {
+      "source": "/nyxr-5.5/",
+      "destination": "/nyxr-5-5/",
       "permanent": true
     }
   ],

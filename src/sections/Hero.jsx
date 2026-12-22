@@ -8,12 +8,12 @@ export default function Hero({ openShot }) {
       <div className="hero-atmosphere" />
       <div className="hero-topline container">
         <span>THE HEART OF YOUR WINDOWS WORKSPACE.</span>
-        <a href="/blog/#nyxr-5-3">
-          <i className="status-dot" /> NYXR 5.3 IS HERE · WE MADE A BROWSER →
+        <a href="/blog/#nyxr-5-5">
+          <i className="status-dot" /> NYXR 5.5 IS HERE · IT BUILDS THE REAL THING →
         </a>
       </div>
       <div className="hero-copy">
-        <Eyebrow>NYXR 5.3 / WITH COBALT</Eyebrow>
+        <Eyebrow>NYXR 5.5 / MADE REAL</Eyebrow>
         <h1 id="hero-title">
           NYXR
           <span className="title-star" aria-hidden="true">
@@ -24,13 +24,13 @@ export default function Hero({ openShot }) {
           A living core. <span>A world of possibilities.</span>
         </h2>
         <p>
-          Your own AI command center for Windows. Speak an idea, build any project, automate a
-          routine or solve tonight’s homework from the real textbook page. And now NYXR has a
-          browser of its own: ask, and it works in Cobalt while you watch.
+          Your own AI command center for Windows. Describe a website, a phone app or a Windows program
+          and NYXR builds it, tries it out, fixes what breaks and puts your site online. It also
+          automates routines, solves homework from the real page and works in its own browser.
         </p>
         <div className="button-row">
           <Button href="/download/">
-            Download NYXR 5.3 <span className="sr-only">for Windows</span>
+            Download NYXR 5.5 <span className="sr-only">for Windows</span>
           </Button>
           <Button href="/cobalt/" secondary>
             Meet Cobalt
@@ -44,7 +44,7 @@ export default function Hero({ openShot }) {
       </div>
       <div className="hero-stage container">
         <div className="stage-coordinate coord-left">
-          N / 05.3
+          N / 05.5
           <br />
           WINDOWS DESKTOP ENVIRONMENT
         </div>

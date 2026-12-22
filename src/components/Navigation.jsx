@@ -101,7 +101,7 @@ export default function Navigation({ page }) {
                 ) : id === 'deskbuddy' ? (
                   'DeskBuddy'
                 ) : id === 'nyxr5' ? (
-                  'NYXR 5.3'
+                  'NYXR 5.5'
                 ) : id === 'coding'
                   ? 'Coding'
                   : id === 'providers'

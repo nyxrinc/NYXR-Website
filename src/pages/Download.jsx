@@ -38,13 +38,13 @@ function Nyxr5Download() {
       <div className="nyxr5-download-copy">
         <span className="nyxr5-tag">WINDOWS · {preview.version.toUpperCase()}</span>
         <h2 id="nyxr5-download-title">
-          NYXR <span className="text-cyan">5.3</span>
+          NYXR <span className="text-cyan">5.5</span>
         </h2>
         <p>
-          With Cobalt: our new browser, which NYXR can work in for you. Get it from NYXR’s Settings or from{' '}
-          <a href={cobaltSite}>Cobalt’s own website</a>, on top of everything NYXR already does. One
-          click installs it, no admin rights needed; then a short setup picks your AI and tests your
-          microphone and voice. <a href="/deskbuddy/">Meet DeskBuddy</a>.
+          Made Real: Projects builds websites, phone apps and Windows programs, tries them out like a
+          visitor, fixes what breaks and puts your site online. NYXR can also work in{' '}
+          <a href={cobaltSite}>Cobalt</a>, its own browser. One click installs it, no admin rights needed;
+          then a short setup picks your AI and tests your microphone and voice. <a href="/deskbuddy/">Meet DeskBuddy</a>.
         </p>
         <dl className="release-details">
           <div>
@@ -66,7 +66,7 @@ function Nyxr5Download() {
           icon="download"
           data-testid="nyxr5-download"
         >
-          Download NYXR 5.3
+          Download NYXR 5.5
         </Button>
         <div className="release-resource-links">
           <a href={preview.source.url} download={preview.source.filename}>
@@ -99,7 +99,7 @@ function Nyxr5Download() {
   );
 }
 
-/** Cobalt: the browser NYXR 5.3 works in, downloadable here too. */
+/** Cobalt: the browser NYXR 5.5 works in, downloadable here too. */
 function CobaltDownload() {
   return (
     <section className="nyxr5-download cobalt-download" id="cobalt" aria-labelledby="cobalt-download-title" data-reveal>
@@ -178,7 +178,7 @@ export default function Download() {
       <div className="download-copy" data-reveal>
         <Eyebrow>NYXR / DOWNLOAD</Eyebrow>
         <span className="release-status">
-          <i /> NYXR 5.3 AVAILABLE · WITH COBALT
+          <i /> NYXR 5.5 AVAILABLE · MADE REAL
         </span>
         <h1>
           Your core.
@@ -190,7 +190,7 @@ export default function Download() {
           NYXR do it for you, with the AI you already have or a free one.
         </p>
         <nav className="download-jump-links" aria-label="Downloads">
-          <a href="#nyxr5-preview">NYXR 5.3 for Windows</a>
+          <a href="#nyxr5-preview">NYXR 5.5 for Windows</a>
           <a href="#first-minutes">Your first minutes</a>
           <a href="#exhibition-test">Exhibition Test</a>
           <a href="#nyxr-4">Previous version</a>

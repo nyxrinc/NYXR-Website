@@ -61,7 +61,7 @@ export function CobaltHome() {
     <section className="cobalt-home container" aria-labelledby="cobalt-home-title">
       <header data-reveal>
         <CobaltLink />
-        <Eyebrow>JUST LAUNCHED / NYXR 5.3 · WITH COBALT</Eyebrow>
+        <Eyebrow>COBALT / A BROWSER OF ITS OWN</Eyebrow>
         <h2 id="cobalt-home-title">
           We made a browser. <span>NYXR can use it.</span>
         </h2>
@@ -90,7 +90,7 @@ export default function Cobalt() {
         <div data-reveal>
           <CobaltLink />
           <span className="nyxr5-status">
-            <i /> Cobalt {cobalt.version} · Out now, with NYXR 5.3
+            <i /> Cobalt {cobalt.version} · Works with NYXR 5.5
           </span>
           <h1 id="cobalt-title">
             The browser <span className="text-cyan">NYXR works in.</span>
@@ -101,10 +101,10 @@ export default function Cobalt() {
           </p>
           <div className="button-row">
             <Button href={cobalt.download} icon="download">Download Cobalt</Button>
-            <Button href="/download/#nyxr5-preview" icon="download" secondary>Download NYXR 5.3</Button>
+            <Button href="/download/#nyxr5-preview" icon="download" secondary>Download NYXR 5.5</Button>
           </div>
           <p className="nyxr5-note">
-            Cobalt {cobalt.version} · {cobalt.size} · Windows 10 and 11, 64-bit. Already have NYXR 5.3? Get it in Settings → Cobalt mode.
+            Cobalt {cobalt.version} · {cobalt.size} · Windows 10 and 11, 64-bit. Already have NYXR? Get it in Settings → Cobalt mode.
           </p>
         </div>
       </section>
@@ -188,11 +188,11 @@ export default function Cobalt() {
       <section className="nyxr5-cta container" aria-labelledby="cobalt-cta-title" data-reveal>
         <h2 id="cobalt-cta-title">Get them both.</h2>
         <p>
-          Install NYXR 5.3 and Cobalt, open NYXR’s Settings and switch on Cobalt mode. Both are free.
+          Install NYXR 5.5 and Cobalt, open NYXR’s Settings and switch on Cobalt mode. Both are free.
         </p>
         <div className="button-row">
           <Button href={cobalt.download} icon="download">Download Cobalt</Button>
-          <Button href="/download/#nyxr5-preview" icon="download" secondary>Download NYXR 5.3</Button>
+          <Button href="/download/#nyxr5-preview" icon="download" secondary>Download NYXR 5.5</Button>
         </div>
         <p className="nyxr5-note">
           <a href="/blog/#nyxr-5-3">How we built it</a> · <a href={cobalt.notes}>Cobalt’s release notes</a>

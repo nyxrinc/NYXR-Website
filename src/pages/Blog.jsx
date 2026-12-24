@@ -4,25 +4,16 @@ import { posts } from '../data/blog';
 /** The NYXR blog: release write-ups with measured results. */
 export default function Blog() {
   return (
-    <section className="blog-page container" aria-labelledby="blog-title">
+    <section className="doc" aria-labelledby="blog-title">
       <Eyebrow>NYXR / BLOG</Eyebrow>
-      <h1 id="blog-title">Notes from the core.</h1>
+      <h1 id="blog-title">Notes.</h1>
       <p className="blog-lede">What we built, how we measured it, and what we didn’t get right yet.</p>
-      <nav className="blog-index" aria-label="Posts">
-        {posts.map((post) => (
-          <a key={post.id} href={`#${post.id}`}>
+      {posts.map((post, i) => (
+        <details key={post.id} className="note" id={post.id} open={i === 0}>
+          <summary>
             <time dateTime={post.date}>{post.dateLabel}</time>
             <strong>{post.title}</strong>
-          </a>
-        ))}
-      </nav>
-      {posts.map((post) => (
-        <article key={post.id} className="blog-post" id={post.id} aria-labelledby={`${post.id}-title`}>
-          <header>
-            <span className="release-channel">{post.tag}</span>
-            <time dateTime={post.date}>{post.dateLabel}</time>
-          </header>
-          <h2 id={`${post.id}-title`}>{post.title}</h2>
+          </summary>
           <p className="blog-summary">{post.summary}</p>
           {post.sections.map((section) => (
             <section key={section.heading} className="blog-section" data-reveal>
@@ -81,7 +72,7 @@ export default function Blog() {
               Release notes
             </Button>
           </div>
-        </article>
+        </details>
       ))}
     </section>
   );

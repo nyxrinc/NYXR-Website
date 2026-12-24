@@ -29,7 +29,7 @@ export default function LatestSetupGuide() {
         NYXR pauses for an active chat or existing draft and does not restart a session on app
         launch. Use Stop when finished. It never treats a send attempt as delivery, and uncertain
         submissions are inspected rather than replayed. This beta supports WhatsApp Web only.{' '}
-        <a href="/computer-use/#background-replies">See browser capabilities and limitations</a>.
+        <a href="/guide/#background-replies">See browser capabilities and limitations</a>.
       </p>
       <h3 id="voice-presets">Voice and sound are separate</h3>
       <p>

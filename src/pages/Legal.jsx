@@ -619,7 +619,7 @@ const policies = {
 export default function LegalPage({ page }) {
   if (page === 'contact')
     return (
-      <article className="information-page contact-page container">
+      <article className="doc contact-page">
         <Eyebrow>NYXR / CONTACT</Eyebrow>
         <h1>Let’s keep in touch.</h1>
         <p>
@@ -659,7 +659,7 @@ export default function LegalPage({ page }) {
     );
   const policy = policies[page];
   return (
-    <article className="information-page legal-page container">
+    <article className="doc legal-page">
       <Eyebrow>NYXR / POLICIES</Eyebrow>
       <h1>{policy.title}</h1>
       <p className="policy-updated">Last updated {updated}</p>

@@ -90,7 +90,7 @@ export function CompanionDownload() {
       <div className="release-resource-links">
         <a href="/guide/#phone-companion">Setup &amp; permissions</a>
         <a href="/phone/">Explore the companion</a>
-        <a href="/pricing/#phone-limits">Phone limits &amp; plans</a>
+        <a href="/phone/">Phone limits &amp; plans</a>
       </div>
     </article>
   );
@@ -212,7 +212,7 @@ export function CompanionGuide() {
       </p>
       <p>
         Phone replies and handoffs have a separate action allowance from AI tokens. See{' '}
-        <a href="/pricing/#phone-limits">phone limits on Pricing</a>. Paid plan previews do not
+        <a href="/phone/">phone limits on Pricing</a>. Paid plan previews do not
         unlock entitlements; payments remain inactive. If pairing fails, check Wi-Fi, permissions
         and battery restrictions, then contact support with sanitized diagnostics, never message
         contents or pairing secrets.

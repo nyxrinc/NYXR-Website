@@ -35,10 +35,10 @@ function Reel() {
   return (
     <section className="reel" id="made" data-pin data-core="0.9,0.2,0" aria-labelledby="made-title">
       <div className="stick">
-        <div className="reel-head"><Words id="made-title">NYXR made these.</Words><p data-in="up">Real websites and games, each from a few messages. Point at one to see its own colours.</p></div>
+        <div className="reel-head"><Words id="made-title">NYXR made these.</Words><p data-in="up">Real websites and games, each from a few messages.</p></div>
         <div className="reel-window"><ul className="track" data-track>
           {made.map(([id, name, what]) => (
-            <li key={id} tabIndex={0} className="made"><div className="made-pic"><img src={`/made/${id}-blue.webp`} alt={`${name}, made with NYXR`} width="1280" height="800" loading="lazy" /><img className="own" src={`/made/${id}.webp`} alt="" width="1280" height="800" loading="lazy" /></div><h3>{name}</h3><p>{what}</p></li>
+            <li key={id} tabIndex={0} className="made"><div className="made-pic"><img src={`/made/${id}.webp`} alt={`${name}, made with NYXR`} width="1280" height="800" loading="lazy" /></div><h3>{name}</h3><p>{what}</p></li>
           ))}
         </ul></div>
       </div>

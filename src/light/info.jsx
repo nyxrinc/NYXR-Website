@@ -113,7 +113,7 @@ export const info = {
     content: (
       <>
         <p>Every picture of the app is the real NYXR 5, opened with a made-up name and an empty data folder. Nobody’s chats or keys are in them.</p>
-        <p>The websites and games on the home page were built by NYXR itself from a few messages each. We only photographed them and tinted the pictures blue. Point at one to see its real colours. Some were made with a test version that isn’t out yet.</p>
+        <p>The websites and games on the home page were built by NYXR itself from a few messages each. We only photographed them. Some were made with a test version that isn’t out yet.</p>
         <h2>Photos inside them</h2>
         <ul>
           <li>Monsoon Loud: photo by Andre Benz, CC0, from Wikimedia Commons.</li>

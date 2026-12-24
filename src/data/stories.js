@@ -25,8 +25,8 @@ export const stories = {
     { t: 'Your rules.', p: 'Give a project its own rules, skills and tools. Or let a second AI read the work with fresh eyes.', day: true },
   ] },
   games: { title: 'Say a game.\nPlay it.', lead: 'Game Studio builds it beside your chat. Every message changes it.', pic: { src: S + 'fullscreen.webp', alt: 'Game Studio: the chat on the left, Neon Rush on the right', w: 1650, h: 920 }, go: ['Download NYXR 5.5', '/download/'], parts: [
-    { t: 'Iron Ashes.', p: 'A steam train, a dead desert and one last bridge, in 3D.', pic: { src: '/made/iron-ashes-blue.webp', own: '/made/iron-ashes.webp', alt: 'Iron Ashes, a 3D game made with NYXR', w: 1280, h: 800 } },
-    { t: 'Baaja!', p: 'A brass band keeps a whole street awake until sunrise.', pic: { src: '/made/baaja-blue.webp', own: '/made/baaja.webp', alt: 'Baaja!, a tower defence game made with NYXR', w: 1280, h: 800 } },
+    { t: 'Iron Ashes.', p: 'A steam train, a dead desert and one last bridge, in 3D.', pic: { src: '/made/iron-ashes.webp', alt: 'Iron Ashes, a 3D game made with NYXR', w: 1280, h: 800 } },
+    { t: 'Baaja!', p: 'A brass band keeps a whole street awake until sunrise.', pic: { src: '/made/baaja.webp', alt: 'Baaja!, a tower defence game made with NYXR', w: 1280, h: 800 } },
     { t: 'It plays\nbefore you do.', p: 'NYXR tests the controls with real keys and clicks, and lets a robot try to win. What breaks is repaired.', core: '0.78,0.5,0.17' },
     { t: 'Yours to keep.', p: 'Each version is a page in your own folder. It opens in any browser.', day: true },
   ] },

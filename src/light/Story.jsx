@@ -9,7 +9,6 @@ import { Ending } from './Home';
 
 const where = (h) => (h === 'cobalt' ? cobalt.download : h === 'site' ? cobaltSite : h);
 function Shown({ pic, eager }) {
-  if (pic.own) return <div className="picture two" data-go tabIndex={0}><img src={pic.src} alt={pic.alt} width={pic.w} height={pic.h} loading="lazy" /><img className="own" src={pic.own} alt="" width={pic.w} height={pic.h} loading="lazy" /></div>;
   return <Picture {...pic} eager={eager} className={pic.small ? 'small' : pic.tall ? 'tall' : ''} />;
 }
 

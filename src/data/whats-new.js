@@ -1,8 +1,8 @@
 // Product facts from the current desktop source. Not a release-manifest override.
 export const sourceUpdate = {
-  date: '23 December 2026',
-  label: 'NYXR 5.5 · Made Real',
-  href: '/updates/#nyxr-5-5',
+  date: '25 December 2026',
+  label: 'NYXR 5.6 · Made Beautiful',
+  href: '/updates/#nyxr-5-6',
 };
 export const openJarvisCloudProviders = [
   'OpenRouter',
@@ -13,12 +13,24 @@ export const openJarvisCloudProviders = [
   'MiniMax',
 ];
 
-// Items marked nyxr51 are part of NYXR 5.5; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
+// Items marked nyxr51 are part of NYXR 5.6; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
 export const recentCapabilities = [
+  {id:'nyxr56-beauty',nyxr51:true,icon:'spark',title:'Websites that move.',
+   text:'Pages come alive as you scroll: things pop up, rows rest at each card, headlines arrive letter by letter. NYXR checks that every photo fits its words and that nothing lies on top of anything.',
+   detail:'It looks at every page on a computer and a phone before you see it.',
+   href:'/nyxr-5-6/',link:'See what’s new in 5.6',pages:['coding','chat','intelligence']},
+  {id:'nyxr56-games',nyxr51:true,icon:'code',title:'Games worth finishing.',
+   text:'A robot plays each new game to its end. Too easy, or impossible to win? Then the game goes back to be fixed.',
+   detail:'NYXR also has new rules for length, danger and “one more try”.',
+   href:'/updates/#nyxr-5-6',link:'See what changed',pages:['games','coding']},
+  {id:'nyxr56-slides',nyxr51:true,icon:'panel',title:'Slides that are designed.',
+   text:'Covers, cards, steps, comparisons and big statements instead of the same list on every slide. They look the same in NYXR and in PowerPoint.',
+   detail:'Everything stays editable in PowerPoint.',
+   href:'/updates/#nyxr-5-6',link:'See what changed',pages:['slideshows','students']},
   {id:'nyxr55-build',nyxr51:true,icon:'code',title:'It builds the real thing.',
    text:'Describe an app and get an app: a website, an Android .apk, a Windows program with its installer, a command-line tool or a server. NYXR opens it, uses it and fixes what breaks before it hands it over.',
    detail:'The first Android app needs Google’s free tools. NYXR shows their size and licence and waits for your click.',
-   href:'/nyxr-5-5/',link:'See what 5.5 builds',pages:['coding','chat','intelligence']},
+   href:'/nyxr-5-6/',link:'See what NYXR builds',pages:['coding','chat','intelligence']},
   {id:'nyxr55-publish',nyxr51:true,icon:'route',title:'Your site, online.',
    text:'Press Publish in Projects and your website gets its own address through your own free Vercel account. Change something and publish again, or take it offline whenever you like.',
    detail:'Nothing goes online by itself. Your notes and NYXR’s helper files stay on your PC.',

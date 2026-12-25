@@ -7,7 +7,7 @@ export function SourceAvailability({ compact = false }) {
     <aside className={`source-availability ${compact ? 'is-compact' : ''}`}>
       <Icon name="timeline" size={19} />
       <div>
-        <strong>All in NYXR 5.5</strong>
+        <strong>All in NYXR 5.6</strong>
         <p>
           Everything here is in the NYXR 5 download and its matching source. Cards tagged NYXR 5 are new to NYXR 5; the rest came from NYXR 4 and carry over.
         </p>
@@ -57,7 +57,7 @@ export default function SourceUpdates({ page, all = false }) {
             key={item.id}
             id={item.id === 'background-replies' ? 'background-replies' : undefined}
           >
-            {item.nyxr51 ? <span className="nyxr5-tag">IN NYXR 5.5</span> : item.nyxr5 && <span className="nyxr5-tag">NYXR 5</span>}
+            {item.nyxr51 ? <span className="nyxr5-tag">IN NYXR 5.6</span> : item.nyxr5 && <span className="nyxr5-tag">NYXR 5</span>}
             <span className="source-feature-icon">
               <Icon name={item.icon} size={23} />
             </span>
@@ -118,7 +118,7 @@ export function HomeEvolution() {
           </a>
         ))}
         <span className="evolution-caption">
-          NYXR 5.5 · OUT NOW · <a href="/nyxr-5-5/">Introducing NYXR 5.5</a> ·{' '}
+          NYXR 5.6 · OUT NOW · <a href="/nyxr-5-6/">Introducing NYXR 5.6</a> ·{' '}
           <a href="/download/">Compare downloads</a>
         </span>
       </div>

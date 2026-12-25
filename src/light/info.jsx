@@ -24,7 +24,7 @@ export const info = {
         <details className="fold">
           <summary>Talk to it</summary>
         <p>
-          Press F2 in any app to turn on the hands-free bar, then hold F8 and speak. Hover the bar to type instead, or switch it to Write for me to have NYXR type into the textbox you clicked. Typing “/” in a chat lists every command, and you can change the look by just asking (“change the theme to Rain”). <a href="/nyxr-5-5/">Introducing NYXR 5</a>.
+          Press F2 in any app to turn on the hands-free bar, then hold F8 and speak. Hover the bar to type instead, or switch it to Write for me to have NYXR type into the textbox you clicked. Typing “/” in a chat lists every command, and you can change the look by just asking (“change the theme to Rain”). <a href="/nyxr-5-6/">Introducing NYXR 5</a>.
         </p>
         </details>
         <details className="fold">

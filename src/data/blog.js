@@ -2,6 +2,50 @@
 
 export const posts = [
   {
+    id: 'nyxr-5-6',
+    date: '2026-12-25',
+    dateLabel: '25 December 2026',
+    tag: 'RELEASE · MADE BEAUTIFUL',
+    title: 'NYXR 5.6, Made Beautiful: working was only half of it.',
+    summary:
+      'NYXR 5.5 made things that work. Then we looked at them honestly, and some were dull. So NYXR practised: website after website, game after game, each one marked and picked apart. Here is what it learned, and what we got wrong ourselves.',
+    sections: [
+      {
+        heading: 'A page can work and still be boring',
+        body: [
+          'Our early websites passed every check. The links worked, the forms worked, and you still scrolled past everything. The text was long, the lists were longer, and nothing happened on the way down.',
+          'Now NYXR plans what each part of a page does when you reach it. Things pop up, rows glide and then rest at each card, headlines arrive letter by letter. The words got shorter. And before you see anything, it checks that each photo shows what the text next to it says.',
+        ],
+      },
+      {
+        heading: 'A robot that plays to the end',
+        body: [
+          'Every new game is played by a robot with the real keys, much faster than a person. That sounds like a simple test. It kept finding things that no screenshot shows.',
+        ],
+        list: [
+          ['A heist in 97 seconds', 'The robot walked out with the painting and was never caught once. A game that can’t be lost isn’t a game, so NYXR now sends those back for more danger.'],
+          ['34 minutes between two puddles', 'In a haunted hotel the robot cleaner couldn’t decide which mess to mop first, and wandered between them for half an hour of game time. Our check blamed a slow PC. Now it notices when nobody gets any further.'],
+          ['A fault that wasn’t there', 'Our mouse test ran during a game’s ending scene, where the camera moves by itself, and called the controls broken. The AI looked for that bug for two rounds. That mistake was ours.'],
+        ],
+      },
+      {
+        heading: 'One call instead of two',
+        body: [
+          'NYXR used to ask your AI what kind of request it had, and then ask again for the answer. For an ordinary question both now happen in one go. The same question with Gemini Hydrogen took about 24 seconds before and about 11 after.',
+        ],
+      },
+      {
+        heading: 'A hole we closed',
+        body: [
+          'While testing we found that a few requests could still reach your apps after you had switched Computer control off. Off has to mean off. It is closed, and a test now goes through every kind of task NYXR knows to make sure it stays that way.',
+        ],
+        note: 'What it still can’t do: the robot can tell that a game can be won, not that it is fun. That is still up to you. And a free AI takes longer than a paid one.',
+      },
+    ],
+    sources:
+      'Measured on a Windows 11 PC on 25 December 2026, with the NYXR 5.6 source and Gemini 4 Hydrogen through Antigravity: single questions, a handful of runs. Your times depend on your AI and your connection.',
+  },
+  {
     id: 'nyxr-5-5',
     date: '2026-12-23',
     dateLabel: '23 December 2026',

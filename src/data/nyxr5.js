@@ -1,5 +1,5 @@
 // NYXR 5: what is built today, compared honestly with the first NYXR 4 build.
-// NYXR 5.5 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
+// NYXR 5.6 is the NYXR download; NYXR 4 beta 6 remains as the previous version.
 import release from './nyxr5-release.json';
 
 export const nyxr5Release = release;
@@ -8,8 +8,8 @@ export const nyxr5Size = `${Math.round(release.installer.bytes / 1_000_000)} MB`
 export const nyxr5 = {
   status: 'AVAILABLE NOW',
   statusNote:
-    'NYXR 5.5 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
-  date: '23 December 2026',
+    'NYXR 5.6 is the NYXR to download: one click installs it, and a short setup picks your AI and voice. It is not yet code-signed, so Windows may ask you to confirm. It installs over earlier NYXR 5 versions and shares your chats and settings with NYXR 4. Updates download only what changed.',
+  date: '25 December 2026',
 };
 
 // The first NYXR 4 build (an early single-file alpha, labelled "OS v3.5" inside) vs NYXR 5 today.
@@ -242,4 +242,5 @@ export const timeline = [
   ['NYXR 5.2', 'Officially Frontier: NYXR DeskBuddy on your desk, one-click Claude Code, Codex and Antigravity, homework from the real textbook page, answers that check themselves, typeset maths, any project type, Mission Control, a visible cursor when NYXR drives, and small signed updates.'],
   ['NYXR 5.3', 'With Cobalt: a browser of its own that NYXR can open, read and fill in for you, with every change checked and a Stop button in reach.'],
   ['NYXR 5.5', 'Made Real: Projects builds real websites, phone apps and Windows programs, tries them like a visitor, fixes what breaks and puts your site online.'],
+  ['NYXR 5.6', 'Made Beautiful: websites that move, games a robot has played to the end, designed slides, and one call to your AI per answer instead of two.'],
 ];

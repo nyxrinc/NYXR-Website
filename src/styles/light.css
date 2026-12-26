@@ -8,7 +8,7 @@
 }
 :root.day { --text: #04163a; --soft: #1f4777; --line: rgba(8, 58, 140, .28); --btn: #06225a; --btn-text: #eef8ff; }
 *, *::before, *::after { box-sizing: border-box; }
-html { background: var(--night); color: var(--text); font: 400 18px/1.55 "Google Sans", "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
+html { background: var(--night); color: var(--text); font: 400 18px/1.55 "Google Sans", "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; overflow-x: clip; }
 body { margin: 0; overflow-x: clip; transition: color .5s; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; } ul, ol { padding: 0; list-style: none; }
 h1, h2 { font-weight: 600; letter-spacing: -.055em; line-height: .94; } h3 { font-weight: 600; letter-spacing: -.025em; line-height: 1.15; }

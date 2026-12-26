@@ -80,8 +80,9 @@ export const stories = {
   cobalt: { title: 'A browser\nof its own.', lead: 'Cobalt is our free browser for Windows. NYXR can work in it while you watch.', pic: { src: '/cobalt/royal-azure.webp', alt: 'Cobalt’s home page in its Azure theme', w: 1456, h: 908 }, go: ['Download Cobalt', 'cobalt'], extra: ['Cobalt’s website', 'site'], parts: [
     { t: 'Ask.\nWatch.\nDone.', rows: [['It reads', 'the text, the buttons and the boxes'], ['It acts', 'opens tabs, clicks and fills in forms'], ['It checks', 'looks at the page again after each step']] },
     { t: 'You keep\ncontrol.', p: 'A glowing edge and a Stop button show when NYXR is working. It never reads or types passwords.', pic: { src: '/cobalt/midnight-cobalt.webp', alt: 'Cobalt in its Midnight theme', w: 1456, h: 908 } },
+    { t: 'Your main\nbrowser?', rows: [['It opens your links', 'and web pages and PDFs from your PC'], ['Real full screen', 'for YouTube, or any page with F11'], ['Private tabs', 'forgotten when you close them'], ['Extensions', 'from the Chrome Web Store, new in 1.1']] },
     { t: 'Good on\nits own.', day: true, rows: [['Tabs down the side', 'so you can read every title'], ['A shield', 'against 33 ad and tracking networks'], ['Profiles', 'school, work and family'], ['Six themes', 'that move with your cursor']] },
-    { t: 'Not yet.', p: 'Chrome extensions and passkeys don’t work. There is no Mac or phone version, and Windows may ask before it opens, because Cobalt isn’t code-signed.', core: '0.8,0.5,0.14' },
+    { t: 'Not yet.', p: 'Passkeys and Netflix don’t work, and some Chrome extensions won’t either. There is no Mac or phone version, and Windows may ask before it opens, because Cobalt isn’t code-signed.', core: '0.8,0.5,0.14' },
   ] },
   'in-motion': { title: 'See it move.', lead: 'Twenty seconds inside an earlier NYXR, filmed from the real app.', film: true, core: '0.9,0.5,0', go: ['Download NYXR 5.6', '/download/'], parts: [] },
   gallery: { title: 'The real app.', lead: 'No drawings. Every picture is NYXR, with a made-up name.', pic: home, go: ['How they were made', '/captures/'], parts: [

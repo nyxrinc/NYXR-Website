@@ -185,7 +185,7 @@ export const posts = [
       },
       {
         heading: 'What it can’t do yet',
-        note: 'Cobalt is for Windows only, and it isn’t code-signed yet, so Windows may ask before it runs. Chrome extensions and passkeys don’t work in it. NYXR needs an AI to work on a page, so each step takes as long as that AI takes to think: a short form can take twenty seconds, or a few minutes. And when it works on a page, your AI provider sees what’s on it.',
+        note: 'Cobalt is for Windows only, and it isn’t code-signed yet, so Windows may ask before it runs. Chrome extensions and passkeys don’t work in it. (Update, 26 December: since Cobalt 1.1 you can add extensions, though some won’t work yet.) NYXR needs an AI to work on a page, so each step takes as long as that AI takes to think: a short form can take twenty seconds, or a few minutes. And when it works on a page, your AI provider sees what’s on it.',
       },
     ],
     sources:

@@ -1,10 +1,10 @@
-// Cobalt, the browser NYXR 5.3 works in. Facts come from the public release cobalt-v1.0.0 and the app itself.
+// Cobalt, the browser NYXR works in. Facts come from the public release cobalt-v1.1.0 and the app itself.
 export const cobaltSite = 'https://cobalt-browser.vercel.app/';
 export const cobalt = {
-  version: '1.0.0',
+  version: '1.1.0',
   size: '119 MB',
-  download: 'https://github.com/nyxrinc/NYXR-Website/releases/download/cobalt-v1.0.0/Cobalt-Setup-1.0.0-x64.exe',
-  notes: 'https://github.com/nyxrinc/NYXR-Website/releases/tag/cobalt-v1.0.0',
+  download: 'https://github.com/nyxrinc/NYXR-Website/releases/download/cobalt-v1.1.0/Cobalt-Setup-1.1.0-x64.exe',
+  notes: 'https://github.com/nyxrinc/NYXR-Website/releases/tag/cobalt-v1.1.0',
 };
 
 // Real photos of Cobalt 1.0.0 with an empty profile. glow = the light the site puts behind each one.
@@ -49,7 +49,7 @@ export const cobaltControl = [
 ];
 
 export const cobaltNotYet = [
-  'Chrome extensions and passkeys don’t work yet.',
+  'Passkeys and copy-protected video, such as Netflix, don’t work yet. Chrome extensions are new, and some won’t work.',
   'It’s for Windows 10 and 11, 64-bit. There is no Mac, Linux or phone version.',
   'It isn’t code-signed yet, so Windows may ask before it runs.',
   'Cobalt tells you about a new version; you install it yourself.',

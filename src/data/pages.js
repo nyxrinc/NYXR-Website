@@ -123,7 +123,7 @@ export const pages = [
     label: 'Macros',
     group: 'Intelligence',
     description:
-      'Record a workflow, understand its plan and replay it through Windows-Use with verification.',
+      'Do a task once and NYXR repeats it. It finds buttons by name, shows every step in plain words and asks when it is stuck.',
   },
   {
     id: 'providers',

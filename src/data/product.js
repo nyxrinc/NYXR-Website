@@ -119,7 +119,7 @@ export const gallery = [
     id: 'macros',
     title: 'Record. Review. Replay.',
     category: 'Workspace',
-    description: 'Commands → Macros: record with F5 to stop, review the steps, replay with checks.',
+    description: 'Commands → Macros: record a task once or describe it, check the readable steps, run it.',
   },
   {
     id: 'student',

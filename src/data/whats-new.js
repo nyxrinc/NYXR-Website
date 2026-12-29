@@ -15,6 +15,14 @@ export const openJarvisCloudProviders = [
 
 // Items marked nyxr51 are part of NYXR 5.7; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
 export const recentCapabilities = [
+  {id:'nyxr571-cartoons',nyxr51:true,icon:'spark',title:'One sentence. A whole cartoon.',
+   text:'Stickman stories and block towns with one strange rule. NYXR writes them, acts them out and films them.',
+   detail:'In Studio → Videos. The voice comes from your own ElevenLabs or Fish Audio key.',
+   href:'/videos/',link:'See the cartoons',pages:['chat','students']},
+  {id:'nyxr571-macros',nyxr51:true,icon:'code',title:'Macros you can read.',
+   text:'Do a task once, or describe it. Every step is a plain sentence you can change, and NYXR says why when it is stuck.',
+   detail:'It finds buttons by name, so a window may move. What you type into a password box is never saved.',
+   href:'/macros/',link:'See macros',pages:['macros','computer']},
   {id:'nyxr57-videos',nyxr51:true,icon:'spark',title:'A topic in. A film out.',
    text:'Type a topic, pick a shape and a length. NYXR writes the story, speaks it, animates it, adds music and captions and gives you an MP4.',
    detail:'The voice comes from your own ElevenLabs or Fish Audio key. Without one the film has music and text.',

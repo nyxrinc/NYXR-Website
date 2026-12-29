@@ -12,7 +12,19 @@ export default function Updates() {
     <section className="doc">
       <Eyebrow>NYXR / RELEASE NOTES</Eyebrow>
       <h1>What changed.</h1>
-      <details className="note" id="nyxr-5-7" open>
+      <details className="note" id="nyxr-5-7-1" open>
+        <summary><span className="release-channel">NYXR 5.7.1 · MADE TO PLAY · WINDOWS</span><time dateTime="2026-12-29">29 DECEMBER 2026</time><strong>Cartoons, and macros made new.</strong></summary>
+        <p><strong>Cartoons.</strong> Studio → Videos makes stickman cartoons and “In this town” block stories from one sentence.</p>
+        <p><strong>Macros, rebuilt.</strong> Do a task once, or describe it in words. NYXR finds buttons by name, shows every step as a plain sentence, and
+          pauses with a reason when it is stuck. What you type into a password box is never saved. Macros from an older NYXR are brought over; if one doesn’t
+          run, record it again.</p>
+        <p><strong>Instant answers.</strong> Sums, units and dates are worked out at once, without an AI.</p>
+        <p><strong>Fixed.</strong> A study plan or a school play is no longer answered with program code, you can ask for your notes in any words, and films
+          with captions switched off have none.</p>
+        <p>From NYXR 5.2.1 this is a small <strong>Update now</strong> in Settings → Updates. Otherwise{' '}
+          <a href="/download/#nyxr5-preview">download NYXR 5.7.1</a>.</p>
+      </details>
+      <details className="note" id="nyxr-5-7">
         <summary><span className="release-channel">NYXR 5.7 / 5.7.0 · MADE TO PLAY · WINDOWS</span><time dateTime="2026-12-29">29 DECEMBER 2026</time><strong>Videos from a topic, and games that feel right.</strong></summary>
         <p><strong>Videos.</strong> New in Studio: type a topic, pick a shape and a length, press Make video. NYXR writes the story, speaks it with your own
           ElevenLabs or Fish Audio key, animates it, and adds music and captions. 60 kinds of scenes, 18 looks. Afterwards you can change the words, the look

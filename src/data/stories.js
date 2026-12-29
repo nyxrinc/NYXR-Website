@@ -10,6 +10,8 @@ export const stories = {
     { t: 'Ask on.', p: 'Research follows the conversation now, with the picture you sent earlier.', core: '0.78,0.5,0.17' },
   ] },
   videos: { title: 'Your topic.\nIn motion.', lead: 'One sentence is enough. NYXR makes the whole film: story, voice, pictures, music and captions.', core: '0.9,0.5,0', film: { src: '/videos/made-by-nyxr.mp4', type: 'video/mp4', poster: '/screenshots/made-by-nyxr.webp', label: 'A short animated film NYXR made from one sentence', credit: 'Made by NYXR from “Why do cats purr?”, without a voice. Icons by Streamline, CC BY 4.0.' }, go: ['Download NYXR 5.7', '/download/'], parts: [
+    { t: 'Stickmen\nwith feelings.', p: 'Write one sentence. NYXR writes the story, acts it out and films it.', pic: { src: S + 'nyxr571-stickman.webp', alt: 'A stickman cartoon NYXR made: a boy buys a two-dollar ice cream', w: 1600, h: 900 } },
+    { t: 'In this town…', p: 'Block people, one strange rule. Here the mayor is a cat.', pic: { src: S + 'nyxr571-town.webp', alt: 'A block town cartoon NYXR made: two people visit Mayor Whiskers, a cat, at the office', w: 1600, h: 900 } },
     { t: 'Every shape.', p: 'Wide, tall, square, portrait or cinema. From 15 seconds to five minutes.', rows: [['Explainers', 'how something works, step by step'], ['Stories', 'with the same drawn people in every scene'], ['Lessons and quizzes', 'for school'], ['Facts, news, promos', 'and more kinds']] },
     { t: 'Your voice.', p: 'Films speak through your own ElevenLabs or Fish Audio key. Without one they stay silent, with music and text.', day: true },
     { t: 'Change it\nafterwards.', p: 'Say what should change, edit one sentence, or switch the look and the shape. NYXR draws it again.', core: '0.8,0.5,0.15' },
@@ -67,9 +69,11 @@ export const stories = {
     { t: 'Some to\nstart with.', rows: [['/coding', 'for building'], ['/research', 'for finding out'], ['/debugging', 'for repairs'], ['/taste', 'for things that look good']] },
     { t: 'For one task,\nor always.', p: 'Use a skill once, or pin it to a project.', day: true },
   ] },
-  macros: { title: 'Show it once.', lead: 'Record something you do every day. NYXR understands the steps and does them for you.', core: '0.77,0.5,0.21', go: ['Download NYXR 5.7', '/download/'], parts: [
-    { t: 'Three keys.', keys: [['F6', 'start recording'], ['F5', 'stop and save'], ['/macro', 'run it']] },
-    { t: 'It looks\nbefore it clicks.', p: 'If a button has moved or something looks different, NYXR stops and asks you.', core: '0.8,0.5,0.15' },
+  macros: { title: 'Show it once.', lead: 'Do a task once, and NYXR does it again whenever you like.', core: '0.77,0.5,0.21', go: ['Download NYXR 5.7', '/download/'], parts: [
+    { t: 'Or just\nsay it.', p: 'Write what it should do. NYXR writes the steps, and you check them first.', pic: { src: S + 'nyxr571-macros.webp', alt: 'The Macros page with five steps NYXR wrote from one sentence: open Notepad, wait, type, save, open Classroom', w: 1280, h: 630 } },
+    { t: 'It knows\nthe button.', p: 'NYXR finds a button by its name, so a window may move or change size.', day: true },
+    { t: 'You stay\nin charge.', keys: [['F5', 'end a recording'], ['Esc', 'stop a running macro'], ['/macro', 'run one from a chat']] },
+    { t: 'Stuck?\nIt says why.', p: 'Then you choose: try again, skip or stop. What you type into a password box is never saved.', core: '0.8,0.5,0.15' },
   ] },
   personalization: { title: 'Make it\nfeel like you.', lead: 'Change how NYXR looks, sounds and talks. Or just ask: “Change the theme to Rain.”', pic: home, looks: true, go: ['Download NYXR 5.7', '/download/'], parts: [
     { t: 'It remembers\nwhat you like.', p: 'Short answers or long ones, casual or serious. You can read and change everything it remembers.', core: '0.79,0.5,0.17' },

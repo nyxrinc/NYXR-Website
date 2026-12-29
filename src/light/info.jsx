@@ -34,7 +34,7 @@ export const info = {
           <li>Ctrl+Shift+Space shows or hides NYXR from anywhere.</li>
           <li>Ctrl+Alt+A asks about anything on your screen.</li>
           <li>Ctrl+Alt+Backspace stops everything at once.</li>
-          <li>F6 starts macro recording; F5 stops it.</li>
+          <li>F5 ends a macro recording; Esc stops a running macro.</li>
         </ul>
         </details>
         <details className="fold">

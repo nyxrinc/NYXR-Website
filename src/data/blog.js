@@ -2,6 +2,43 @@
 
 export const posts = [
   {
+    id: 'nyxr-5-7',
+    date: '2026-12-29',
+    dateLabel: '29 December 2026',
+    tag: 'RELEASE · MADE TO PLAY',
+    title: 'NYXR 5.7, Made to Play: it makes films now.',
+    summary:
+      'Type a topic, get an animated video. And games got bigger, easier to steer and better tested. Here is how the films work, and what went wrong on the way.',
+    sections: [
+      {
+        heading: 'A film is a plan, not a picture',
+        body: [
+          'Most AI video tools paint every frame. That is slow, costly, and letters come out wrong. NYXR does it differently: your AI writes a plan with the sentences and the scenes, and NYXR’s own film engine draws it on your PC. Text stays sharp, and numbers stay right.',
+          'There are 60 kinds of scenes, from a map to a chemical cycle to a chat on a phone, in 18 looks. A film of a minute takes a few minutes to make.',
+        ],
+      },
+      {
+        heading: 'What practising taught it',
+        body: ['We let NYXR make film after film and looked at every scene.'],
+        list: [
+          ['The octopus that was a swimming pool', 'It looked for a photo of an octopus in blue water and proudly showed a garden with a pool. Now the AI checks what each photo shows, and rather draws the thing than shows a wrong one.'],
+          ['The glass of red water', 'A film about drinking water filled a glass in the colour of its theme: red. Liquids have their own colours now.'],
+          ['A headline nobody printed', 'A history film showed our own words under the name of a real newspaper. That is not fair to the paper, so NYXR’s newspapers no longer carry a real name.'],
+        ],
+      },
+      {
+        heading: 'Games you can steer without thinking',
+        body: [
+          'People who played NYXR’s games told us the same things: the pointer vanished, a key got stuck, the tilting camera gave them a headache. All three are gone, and a check makes sure they stay away.',
+          'NYXR also has a kit for whole cities now, and its robot player drives through every mission before you get the game.',
+        ],
+        note: 'What it still can’t do: the films are animated graphics, not filmed or painted scenes. And a free AI sometimes gets a fact wrong, so read the story before you upload it.',
+      },
+    ],
+    sources:
+      'Measured on a Windows 11 PC on 29 December 2026 with the NYXR 5.7 source, Gemini 4 Hydrogen through Antigravity and a Fish Audio voice. Your times depend on your AI, your voice service and your PC.',
+  },
+  {
     id: 'nyxr-5-6',
     date: '2026-12-25',
     dateLabel: '25 December 2026',

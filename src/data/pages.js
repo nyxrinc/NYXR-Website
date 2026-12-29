@@ -4,10 +4,10 @@ export const pages = [
    description:'Cobalt is our own free browser for Windows, and NYXR can work in it: open pages, read them, click and fill in forms while you watch, with a Stop button. Tabs down the side, six moving themes and a built-in shield.'},
   {id:'deskbuddy',path:'/deskbuddy/',label:'NYXR DeskBuddy',group:'Discover',
    description:'A Wi-Fi speaker with a microphone, built on an ESP32. Hold F8 on your PC and talk; NYXR does it and DeskBuddy answers. One-click setup, finds your PC by itself, measured on the real board.'},
-  {id:'nyxr5',path:'/nyxr-5-6/',label:'Introducing NYXR 5.6',group:'Discover',
-   description:'NYXR 5.6, Made Beautiful: websites, games and slides that look and move better. NYXR builds them, uses them like a visitor, fixes what breaks and puts your site online. Plus Cobalt, DeskBuddy and homework from your real textbook page. Measured, with honest numbers.'},
+  {id:'nyxr5',path:'/nyxr-5-7/',label:'Introducing NYXR 5.7',group:'Discover',
+   description:'NYXR 5.7, Made to Play: animated videos from a topic, and bigger games with controls that feel right. NYXR plays every game itself before it hands it over. Plus Cobalt, DeskBuddy and homework from your real textbook page. Measured, with honest numbers.'},
   {id:'blog',path:'/blog/',label:'Blog',group:'Discover',
-   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. The latest: NYXR 5.6 and how it learned to make things people like looking at.'},
+   description:'Notes from the NYXR core: what we built, how we measured it and what we haven’t got right yet. The latest: NYXR 5.7 and how it learned to make films.'},
   {id:'games',path:'/games/',label:'Game Studio',group:'Workspace',
    description:'Describe a game and play it. In NYXR 5, Game Studio works like an IDE: open a project folder, chat on the left, your game on the right, every version saved.'},
   {
@@ -32,7 +32,7 @@ export const pages = [
     label: 'Release notes',
     group: 'Release',
     description:
-      'NYXR 5.6 and every earlier release: what changed, exact download versions and honest test results.',
+      'NYXR 5.7 and every earlier release: what changed, exact download versions and honest test results.',
   },
   {
     id: 'students',
@@ -50,12 +50,20 @@ export const pages = [
       'Make a slide deck on any topic in Studio or Student: pick a style, get pictures and speaker notes, and download an editable PowerPoint.',
   },
   {
+    id: 'videos',
+    path: '/videos/',
+    label: 'Videos',
+    group: 'Workspace',
+    description:
+      'Type a topic and NYXR makes an animated video: script, voice, music, captions and pictures, as an MP4 in the shape you need.',
+  },
+  {
     id: 'overview',
     path: '/',
     label: 'Home',
     group: 'Discover',
     description:
-      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.6 is here: it makes websites, games and slides that look and move better, and checks them before you see them.',
+      'Meet NYXR, your personal AI assistant for Windows. Think, build, automate and learn in a workspace of your own. NYXR 5.7 is here: it makes animated videos from a topic, and builds bigger games that a robot has played before you do.',
   },
   {
     id: 'features',
@@ -63,7 +71,7 @@ export const pages = [
     label: 'Features',
     group: 'Discover',
     description:
-      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.6, each honestly labelled: available, new, next or planned.',
+      'Explore NYXR coding, voice, Windows tools, Student, Game Studio and what’s new in NYXR 5.7, each honestly labelled: available, new, next or planned.',
   },
   {
     id: 'chat',
@@ -175,7 +183,7 @@ export const pages = [
     label: 'Download',
     group: 'Release',
     description:
-      'Download NYXR 5.6 for Windows: one-click install and a guided setup for your AI and voice, plus the NYXR DeskBuddy firmware. Also the previous NYXR 4. Checksums and requirements.',
+      'Download NYXR 5.7 for Windows: one-click install and a guided setup for your AI and voice, plus the NYXR DeskBuddy firmware. Also the previous NYXR 4. Checksums and requirements.',
   },
   {
     id: 'documentation',

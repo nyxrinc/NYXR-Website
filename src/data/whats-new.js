@@ -1,8 +1,8 @@
 // Product facts from the current desktop source. Not a release-manifest override.
 export const sourceUpdate = {
-  date: '25 December 2026',
-  label: 'NYXR 5.6 · Made Beautiful',
-  href: '/updates/#nyxr-5-6',
+  date: '29 December 2026',
+  label: 'NYXR 5.7 · Made to Play',
+  href: '/updates/#nyxr-5-7',
 };
 export const openJarvisCloudProviders = [
   'OpenRouter',
@@ -13,12 +13,20 @@ export const openJarvisCloudProviders = [
   'MiniMax',
 ];
 
-// Items marked nyxr51 are part of NYXR 5.6; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
+// Items marked nyxr51 are part of NYXR 5.7; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
 export const recentCapabilities = [
+  {id:'nyxr57-videos',nyxr51:true,icon:'spark',title:'A topic in. A film out.',
+   text:'Type a topic, pick a shape and a length. NYXR writes the story, speaks it, animates it, adds music and captions and gives you an MP4.',
+   detail:'The voice comes from your own ElevenLabs or Fish Audio key. Without one the film has music and text.',
+   href:'/videos/',link:'See a film',pages:['chat','slideshows','students']},
+  {id:'nyxr57-games',nyxr51:true,icon:'code',title:'Whole cities to play in.',
+   text:'Ask for an open world and NYXR starts with its own kit: streets, traffic, people, boats, day and night. A robot plays the missions before you do.',
+   detail:'Third-person games steer the way you know it, and first-person games keep the horizon level.',
+   href:'/updates/#nyxr-5-7',link:'See what changed',pages:['games','coding']},
   {id:'nyxr56-beauty',nyxr51:true,icon:'spark',title:'Websites that move.',
    text:'Pages come alive as you scroll: things pop up, rows rest at each card, headlines arrive letter by letter. NYXR checks that every photo fits its words and that nothing lies on top of anything.',
    detail:'It looks at every page on a computer and a phone before you see it.',
-   href:'/nyxr-5-6/',link:'See what’s new in 5.6',pages:['coding','chat','intelligence']},
+   href:'/updates/#nyxr-5-6',link:'See what changed',pages:['coding','chat','intelligence']},
   {id:'nyxr56-games',nyxr51:true,icon:'code',title:'Games worth finishing.',
    text:'A robot plays each new game to its end. Too easy, or impossible to win? Then the game goes back to be fixed.',
    detail:'NYXR also has new rules for length, danger and “one more try”.',
@@ -30,7 +38,7 @@ export const recentCapabilities = [
   {id:'nyxr55-build',nyxr51:true,icon:'code',title:'It builds the real thing.',
    text:'Describe an app and get an app: a website, an Android .apk, a Windows program with its installer, a command-line tool or a server. NYXR opens it, uses it and fixes what breaks before it hands it over.',
    detail:'The first Android app needs Google’s free tools. NYXR shows their size and licence and waits for your click.',
-   href:'/nyxr-5-6/',link:'See what NYXR builds',pages:['coding','chat','intelligence']},
+   href:'/nyxr-5-7/',link:'See what’s new',pages:['coding','chat','intelligence']},
   {id:'nyxr55-publish',nyxr51:true,icon:'route',title:'Your site, online.',
    text:'Press Publish in Projects and your website gets its own address through your own free Vercel account. Change something and publish again, or take it offline whenever you like.',
    detail:'Nothing goes online by itself. Your notes and NYXR’s helper files stay on your PC.',

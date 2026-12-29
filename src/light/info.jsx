@@ -120,7 +120,7 @@ export const info = {
           <li>Pocket Sky: photo by Daniela Cuevas, CC0, from Wikimedia Commons.</li>
         </ul>
         <h2>Drawn for this website</h2>
-        <p>The moving core, the DeskBuddy, the paper and the big keys are drawings. The example on “Try a demo” always plays the same way. The film shows an earlier NYXR.</p>
+        <p>The moving core, the DeskBuddy, the paper and the big keys are drawings. The example on “Try a demo” always plays the same way. The film on “Film” shows an earlier NYXR; the one on “Videos” was made by NYXR 5.7 itself.</p>
       </>
     ),
   },

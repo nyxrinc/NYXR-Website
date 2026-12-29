@@ -51,8 +51,10 @@ function Build() {
   );
 }
 
-function Film() {
-  return <div className="film" data-in="up"><video controls preload="metadata" playsInline poster="/screenshots/nyxr5-home.webp" aria-label="Twenty seconds inside an earlier NYXR"><source src="/videos/nyxr-in-motion.webm" type="video/webm" /></video></div>;
+const inMotion = { src: '/videos/nyxr-in-motion.webm', type: 'video/webm', poster: '/screenshots/nyxr5-home.webp', label: 'Twenty seconds inside an earlier NYXR' };
+function Film({ film }) {
+  const f = film === true ? inMotion : film;
+  return <div className="film" data-in="up"><video controls preload="metadata" playsInline poster={f.poster} aria-label={f.label}><source src={f.src} type={f.type} /></video>{f.credit && <p style={{ margin: '10px 4px 0', fontSize: 14, opacity: 0.75 }}>{f.credit}</p>}</div>;
 }
 
 export default function Story({ id }) {
@@ -68,7 +70,7 @@ export default function Story({ id }) {
         </div>
         {s.pic && <Shown pic={s.pic} eager />}
         {s.device && <div className="desk-pic" data-in="up"><DeskBuddyDevice /></div>}
-        {s.film && <Film />}
+        {s.film && <Film film={s.film} />}
       </section>
       {s.looks && <Looks />}
       {s.parts.map((p, i) => <Part key={p.t} part={p} n={i} />)}

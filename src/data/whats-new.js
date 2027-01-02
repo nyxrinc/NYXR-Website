@@ -1,8 +1,8 @@
 // Product facts from the current desktop source. Not a release-manifest override.
 export const sourceUpdate = {
-  date: '29 December 2026',
-  label: 'NYXR 5.7 · Made to Play',
-  href: '/updates/#nyxr-5-7',
+  date: '3 January 2027',
+  label: 'NYXR 5.8 · On Top of Everything',
+  href: '/updates/#nyxr-5-8',
 };
 export const openJarvisCloudProviders = [
   'OpenRouter',
@@ -13,8 +13,20 @@ export const openJarvisCloudProviders = [
   'MiniMax',
 ];
 
-// Items marked nyxr51 are part of NYXR 5.7; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
+// Items marked nyxr51 are part of NYXR 5.8; items marked nyxr5 arrived with NYXR 5. Cards show a tag.
 export const recentCapabilities = [
+  {id:'nyxr58-onscreen',nyxr51:true,icon:'panel',title:'NYXR over everything.',
+   text:'Press Ctrl+Alt+J and NYXR lies over your whole screen like a helmet display. You keep working, and your clicks reach your apps.',
+   detail:'Talk, ask about your screen, write, run a macro or arrange windows from one ring. Stop is always there.',
+   href:'/on-screen/',link:'See on-screen mode',pages:['computer','voice','macros','chat']},
+  {id:'nyxr58-games',nyxr51:true,icon:'code',title:'3D people in your games.',
+   text:'Football and shooters now get 3D people with faces, clothes and proper moves, plus smoke, sparks and sound.',
+   detail:'The robot that plays your game first now also notices a mouse that turns the wrong way.',
+   href:'/updates/#nyxr-5-8',link:'See what changed',pages:['games','coding']},
+  {id:'nyxr58-claude',nyxr51:true,icon:'nodes',title:'Claude’s own app builds too.',
+   text:'Connect the Claude app on your PC and it can build your NYXR projects, on a free plan too.',
+   detail:'You start each job in Claude yourself. NYXR never sees your Claude login.',
+   href:'/updates/#nyxr-5-8',link:'See what changed',pages:['providers','coding','intelligence']},
   {id:'nyxr571-cartoons',nyxr51:true,icon:'spark',title:'One sentence. A whole cartoon.',
    text:'Stickman stories and block towns with one strange rule. NYXR writes them, acts them out and films them.',
    detail:'In Studio → Videos. The voice comes from your own ElevenLabs or Fish Audio key.',
@@ -46,7 +58,7 @@ export const recentCapabilities = [
   {id:'nyxr55-build',nyxr51:true,icon:'code',title:'It builds the real thing.',
    text:'Describe an app and get an app: a website, an Android .apk, a Windows program with its installer, a command-line tool or a server. NYXR opens it, uses it and fixes what breaks before it hands it over.',
    detail:'The first Android app needs Google’s free tools. NYXR shows their size and licence and waits for your click.',
-   href:'/nyxr-5-7/',link:'See what’s new',pages:['coding','chat','intelligence']},
+   href:'/nyxr-5-8/',link:'See what’s new',pages:['coding','chat','intelligence']},
   {id:'nyxr55-publish',nyxr51:true,icon:'route',title:'Your site, online.',
    text:'Press Publish in Projects and your website gets its own address through your own free Vercel account. Change something and publish again, or take it offline whenever you like.',
    detail:'Nothing goes online by itself. Your notes and NYXR’s helper files stay on your PC.',

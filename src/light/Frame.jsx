@@ -5,7 +5,7 @@ import { Go } from './parts';
 import Icon from '../components/Icon';
 
 const bar = [['nyxr5', 'What’s new'], ['cobalt', 'Cobalt'], ['games', 'Games'], ['students', 'Students'], ['deskbuddy', 'DeskBuddy'], ['pricing', 'Price']];
-const big = [['overview', 'Home'], ['features', 'Everything it can do'], ['coding', 'Websites and apps'], ['games', 'Games'], ['videos', 'Videos'], ['students', 'Students'], ['voice', 'Voice'], ['cobalt', 'Cobalt'], ['deskbuddy', 'DeskBuddy']];
+const big = [['overview', 'Home'], ['features', 'Everything it can do'], ['coding', 'Websites and apps'], ['games', 'Games'], ['videos', 'Videos'], ['onscreen', 'On-screen mode'], ['students', 'Students'], ['voice', 'Voice'], ['cobalt', 'Cobalt'], ['deskbuddy', 'DeskBuddy']];
 const more = [['computer', 'Using your PC'], ['chat', 'Chat'], ['slideshows', 'Slides'], ['providers', 'The AIs'], ['personalization', 'Themes'], ['skills', 'Skills'], ['macros', 'Routines'], ['hud', 'Small window'], ['intelligence', 'Inside the core'], ['phone', 'Phone companion'], ['openjarvis', 'OpenJarvis']];
 const read = [['nyxr5', 'What’s new'], ['updates', 'Release notes'], ['blog', 'Blog'], ['documentation', 'Quick guide'], ['demo', 'Try a demo'], ['gallery', 'Pictures'], ['in-motion', 'Film'], ['pricing', 'Price'], ['about', 'About'], ['contact', 'Contact']];
 const small = [['privacy', 'Privacy'], ['terms', 'Terms'], ['provenance', 'About our pictures']];

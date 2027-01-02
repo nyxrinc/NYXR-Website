@@ -1,10 +1,10 @@
-// Cobalt, the browser NYXR works in. Facts come from the public release cobalt-v1.1.0 and the app itself.
+// Cobalt, the browser NYXR works in. Facts come from the public release cobalt-v1.2.0 and the app itself.
 export const cobaltSite = 'https://cobalt-browser.vercel.app/';
 export const cobalt = {
-  version: '1.1.0',
+  version: '1.2.0',
   size: '119 MB',
-  download: 'https://github.com/nyxrinc/NYXR-Website/releases/download/cobalt-v1.1.0/Cobalt-Setup-1.1.0-x64.exe',
-  notes: 'https://github.com/nyxrinc/NYXR-Website/releases/tag/cobalt-v1.1.0',
+  download: 'https://github.com/nyxrinc/NYXR-Website/releases/download/cobalt-v1.2.0/Cobalt-Setup-1.2.0-x64.exe',
+  notes: 'https://github.com/nyxrinc/NYXR-Website/releases/tag/cobalt-v1.2.0',
 };
 
 // Real photos of Cobalt 1.0.0 with an empty profile. glow = the light the site puts behind each one.
@@ -32,6 +32,7 @@ export const cobaltAsks = [
 ];
 
 export const cobaltAlone = [
+  { icon: 'folder', title: 'Spaces.', text: 'School, gaming and videos each get their own set of tabs. Dark websites, a reading view and translation are one click away.' },
   { icon: 'panel', title: 'Tabs down the side.', text: 'You can read every title, and pages get the full height of the window. Left, right or folded to icons.' },
   { icon: 'spark', title: 'Six themes that move.', text: 'Twelve pictures or your own, particle waves, a fluid cursor and a spotlight that follows you.' },
   { icon: 'shield', title: 'A shield from the start.', text: 'It blocks 33 well-known ad and tracking networks, and sites have to ask before they use your camera or microphone.' },

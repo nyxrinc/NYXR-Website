@@ -2,6 +2,43 @@
 
 export const posts = [
   {
+    id: 'nyxr-5-8',
+    date: '2027-01-03',
+    dateLabel: '3 January 2027',
+    tag: 'RELEASE · ON TOP OF EVERYTHING',
+    title: 'NYXR 5.8, On Top of Everything.',
+    summary:
+      'NYXR can lie over your whole screen now, it has a new look, and its games have real 3D people in them. Here is what was hard about it.',
+    sections: [
+      {
+        heading: 'A window you can click through',
+        body: [
+          'On-screen mode covers the whole screen, but it must never be in your way. So it lets every click through, except on its own buttons.',
+          'The first version flickered, and sometimes stopped reacting. The reason was small: a part we use to let clicks through also hid the whole layer for a moment, every time the pointer crossed a button. NYXR does that switch itself now.',
+        ],
+      },
+      {
+        heading: 'What a day of football taught it',
+        body: ['We let a free AI build a football game for a minute, an hour and a working day. The same problems came back again and again.'],
+        list: [
+          ['The ball stuck to the foot', 'Dribbling now means touches: the ball rolls ahead and the player runs after it.'],
+          ['Everybody had the same face', 'NYXR has a kit of 3D people with different faces, hair and builds.'],
+          ['A mouse that turned the wrong way', 'One AI built a shooter where right was left, and our tester missed it. It now compares pictures before and after the turn.'],
+        ],
+      },
+      {
+        heading: 'A bug we have to own up to',
+        body: [
+          'NYXR 5.7.1 started, but some things behind it did not: macro shortcuts, schedules, DeskBuddy and the links to your browser and phone. One line in the wrong place stopped everything after it, and only a hidden log said so.',
+          'It is fixed, and every build is now started and asked for these parts before it is released.',
+        ],
+        note: 'What it still can’t do: on-screen mode covers one monitor, and a game that looks great still needs you to say what feels wrong.',
+      },
+    ],
+    sources:
+      'Measured on a Windows 11 PC between 29 December 2026 and 3 January 2027 with the NYXR 5.8 source and Gemini 4 Hydrogen through Antigravity.',
+  },
+  {
     id: 'nyxr-5-7',
     date: '2026-12-29',
     dateLabel: '29 December 2026',
